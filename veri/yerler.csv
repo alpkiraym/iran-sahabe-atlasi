@@ -9,15 +9,15 @@ siraz,Şîrâz,Şîrâz,Fars,devam,4.1,238,29.61411,52.55045,yazar,2
 sabur,Sâbûr,Bîşâpûr kalıntıları (Kâzerûn'un 20 km kuzeyi),Fars,harabe,4.2,238-239,29.78004,51.57431,yazar,3
 kazerun,Kâzerûn,Kâzerûn,Fars,devam,4.3,239,29.61856,51.64696,yazar,2
 nubendecan,Nûbendecân,Nûrâbâd (Memasenî),Fars,degisti,4.4,239,30.11326,51.53926,yazar,1
-istahr,İstahr,Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar,Fars,harabe,4.5,240-241,29.98079,52.90707,yazar,7
+istahr,İstahr,Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar,Fars,harabe,4.5,240-241,29.98079,52.90707,yazar,8
 erdesir,Erdeşîr-Hurre,Fîrûzâbâd'ın 2 km kuzeybatısındaki kalıntılar (Cûr/Gûr),Fars,degisti,4.6,241,28.85293,52.53305,yazar,2
 hemedan,Hemedân,Hemedân,Hemedân,devam,5,241-242,34.80617,48.51989,yazar,6
-nihavend,Nihâvend,Nihâvend,Hemedân,devam,5.1,242-243,34.18991,48.36889,yazar,13
+nihavend,Nihâvend,Nihâvend,Hemedân,devam,5.1,242-243,34.18991,48.36889,yazar,14
 desteba,Destebâ,"Hemedân, Kazvin ve Rey arasındaki bölge",Kazvin / Hemedân,bolge,5.2,243-244,35.56281,49.70356,yazar,5
 huzistan,Hûzistân,Hûzistân eyaleti,Hûzistân,bolge,6,244,,,,2
 ahvaz,Ahvâz,Ahvâz,Hûzistân,devam,6.1,244-245,31.32645,48.66921,yazar,5
 tuster,Tüster,Şüşter,Hûzistân,degisti,6.2,245-246,32.05082,48.85342,yazar,14
-cundisapur,Cündişâpûr,Dezfûl'ün 12 km güneyindeki kalıntılar,Hûzistân,harabe,6.3,246,32.29118,48.51248,yazar,2
+cundisapur,Cündişâpûr,Dezfûl'ün 12 km güneyindeki kalıntılar,Hûzistân,harabe,6.3,246,32.29118,48.51248,yazar,3
 sus,Sûs,Şûş,Hûzistân,devam,6.4,246,32.19152,48.25546,yazar,4
 errecan,Errecân,Behbahân'ın 10 km kuzeydoğusundaki kalıntılar,Hûzistân,harabe,6.5,246-247,30.68557,50.34512,yazar,2
 ramhurmuz,Râmhürmüz,Râmhürmüz,Hûzistân,devam,-,242,31.28,49.6036,bu_calisma,1
@@ -32,7 +32,7 @@ tabeseyn,Tâbeseyn,Tabes (Cuhâh) ve Girîn köyü,Yezd / Kirmân,harabe,10.2,25
 kirmansah,Kirmânşâh,Kirmânşâh,Kirmânşâh,devam,11,252,34.38733,47.13224,yazar,1
 dinever,Dînever,Sehne'ye bağlı Dînever,Kirmânşâh,devam,11.1,252,34.58221,47.43487,yazar,2
 hulvan,Hulvân,Serpûl-i Zehâb,Kirmânşâh,degisti,11.2,252-253,34.46501,45.85579,yazar,3
-kum,Kum,Kum,Kum,devam,12,253,34.65881,50.87532,yazar,1
+kum,Kum,Kum,Kum,devam,12,253,34.65881,50.87532,yazar,2
 kumis,Kûmis,Dâmegân,Simnân,degisti,13,253-254,36.16674,54.33114,yazar,6
 mukran,Mukrân,"Çâbahâr, Konârek, Daştiârî, Nîkşehr (İran) ve Pakistan'daki Mekrân",Sîstan ve Belûcistan,devam,14,254-255,25.48641,60.61647,yazar,5
 nisabur,Nîşâbur,Nîşâbur,Razavî Horasan,devam,15,255-256,36.19836,58.789,yazar,30

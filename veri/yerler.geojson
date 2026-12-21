@@ -244,6 +244,7 @@
     "makale_sayfa": "240-241",
     "konum_kaynagi": "yazar",
     "sahabiler": [
+     3,
      5,
      37,
      55,
@@ -333,6 +334,7 @@
      90,
      96,
      99,
+     111,
      114,
      118
     ]
@@ -444,6 +446,7 @@
     "konum_kaynagi": "yazar",
     "sahabiler": [
      30,
+     37,
      122
     ]
    }
@@ -811,6 +814,7 @@
     "makale_sayfa": "253",
     "konum_kaynagi": "yazar",
     "sahabiler": [
+     19,
      37
     ]
    }
