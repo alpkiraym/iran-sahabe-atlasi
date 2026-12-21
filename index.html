@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İran Coğrafyası Dijital Sahâbe Atlası</title>
+<meta name="description" content="İran coğrafyasında bulunan 122 sahâbî ve 44 yerleşim yerinin etkileşimli haritası ve açık veri seti. Alpkıray, Akademik Siyer Dergisi 14 (2026) esas alınmıştır.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-gesture-handling@1.2.2/dist/leaflet-gesture-handling.min.css">
+<style>
+:root{--bg:#f4f2ec;--paper:#fff;--ink:#1d2326;--mut:#5d666b;--line:#dcd8cd;--band:#14352f;--bandink:#f1efe6;--acc:#b5562b;--acc2:#f6e2d6;--sel:#0d6b5b;
+ --c-devam:#0d6b5b;--c-degisti:#2f63b0;--c-harabe:#b5562b;--c-bolge:#7a5aa6}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:var(--sel)}
+header{background:var(--band);color:var(--bandink);padding:14px 18px}
+header .in{max-width:1400px;margin:auto;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(20px,2.6vw,28px);margin:0;line-height:1.15;font-weight:750;letter-spacing:-.01em}
+header p{margin:4px 0 0;color:#c6cfc9;font-size:14px;max-width:80ch}
+.stats{display:flex;gap:18px;font-size:13px;color:#c6cfc9}
+.stats b{display:block;font-size:22px;color:#fff;line-height:1}
+main{max-width:1400px;margin:auto;padding:12px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:1000px){main{grid-template-columns:minmax(0,1fr) 420px;height:calc(100vh - 92px);min-height:560px}}
+.mapbox{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+#map{flex:1;min-height:56vh;background:#1c2427}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 12px;font-size:12.5px;color:var(--mut);border-top:1px solid var(--line)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.side{background:var(--paper);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;overflow:hidden}
+.tabs{display:flex;border-bottom:1px solid var(--line);overflow-x:auto}
+.tabs button{flex:1;border:0;background:none;padding:11px 8px;font-weight:600;color:var(--mut);border-bottom:3px solid transparent;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.pane{flex:1;overflow:auto;padding:12px 14px}
+.pane[hidden]{display:none}
+.search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#fbfaf7;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 10px}
+.chip{border:1px solid var(--line);background:#fbfaf7;border-radius:999px;padding:3px 10px;font-size:12.5px}
+.chip[aria-pressed=true]{background:var(--sel);border-color:var(--sel);color:#fff}
+.fl{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin:8px 0 2px}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li button{width:100%;text-align:left;border:0;background:none;padding:7px 6px;border-radius:6px;display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+ul.list li button:hover{background:#f2efe7}
+ul.list li button[aria-current=true]{background:var(--acc2)}
+ul.list small{color:var(--mut);white-space:nowrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;flex:none;align-self:center}
+.card h2{margin:2px 0 2px;font-size:21px;line-height:1.2}
+.card .sub{color:var(--mut);font-size:13.5px;margin:0 0 8px}
+.back{border:0;background:none;color:var(--sel);padding:0;margin-bottom:6px;font-weight:600}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:13.5px;margin:6px 0 10px}
+.meta dt{color:var(--mut)}.meta dd{margin:0}
+.ev{border-top:1px solid var(--line);padding:8px 0}
+.ev .t{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.ev .t button{border:0;background:none;padding:0;font-weight:650;color:var(--ink);text-align:left}
+.ev .t button:hover{color:var(--sel);text-decoration:underline}
+.ev p{margin:2px 0 0;font-size:13.5px;color:#394145}
+.ev .src{font-size:12px;color:var(--mut)}
+.badge{font-size:11.5px;border-radius:4px;padding:1px 6px;background:#eef1ef;color:#2c3a36;white-space:nowrap}
+.b-fetih{background:#e3efe9;color:#0d5547}.b-sehit{background:#f7e0da;color:#8e2f17}.b-vefat,.b-kabir{background:#ece4f4;color:#5a3a86}.b-vali,.b-kadi{background:#e3ebf7;color:#244f8e}.b-sefer{background:#f6eedb;color:#77571a}
+.lk{border:0;background:none;padding:0;color:var(--sel);font-size:inherit}.lk:hover{text-decoration:underline}
+.note{font-size:12.5px;color:var(--mut);background:#f7f5ef;border-radius:6px;padding:8px 10px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+th{position:sticky;top:-12px;background:#fbfaf7;cursor:pointer;white-space:nowrap}
+th[aria-sort]::after{content:" ↕";color:var(--mut)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.dl{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.dl a,.btn{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:6px 10px;text-decoration:none;color:var(--ink);background:#fbfaf7;font-size:13px}
+.cite{font-size:13px;background:#f7f5ef;border-radius:6px;padding:9px 11px;margin:6px 0}
+.about h3{font-size:15px;margin:14px 0 4px}
+.about p,.about li{font-size:13.5px}
+.leaflet-tooltip.lbl{background:rgba(255,255,255,.92);border:0;box-shadow:0 1px 3px rgba(0,0,0,.3);font:600 12px system-ui,sans-serif;padding:1px 6px;color:#1d2326}
+.leaflet-tooltip.lbl::before{display:none}
+.leaflet-tooltip.lbl.on{background:var(--acc);color:#fff}
+.basesw{position:absolute;top:10px;right:10px;z-index:500;display:flex;background:#fff;border-radius:7px;box-shadow:0 1px 4px rgba(0,0,0,.3);overflow:hidden}
+.basesw button{border:0;background:#fff;padding:6px 10px;font-size:12.5px;font-weight:600}
+.basesw button[aria-pressed=true]{background:var(--band);color:#fff}
+.leaflet-control-zoom a{width:36px!important;height:36px!important;line-height:36px!important}
+footer{max-width:1400px;margin:0 auto;padding:4px 14px 18px;font-size:12px;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div>
+<h1>İran Coğrafyası Dijital Sahâbe Atlası</h1>
+<p>Sahâbîlerin İran'da fethettiği, idare ettiği, yerleştiği ve vefat ettiği yerler. Veriler Alpkıray'ın Akademik Siyer Dergisi 14 (2026) makalesinden alınmıştır; her bilgi makaledeki sayfasıyla verilir.</p>
+</div>
+<div class="stats"><span><b id="st-s">122</b>sahâbî</span><span><b id="st-y">44</b>yer</span><span><b id="st-b">212</b>bağlantı</span></div>
+</div></header>
+<main>
+<section class="mapbox" aria-label="Harita">
+<div id="map"></div>
+<div class="basesw" role="group" aria-label="Harita altlığı"><button data-b="sat" aria-pressed="true">Uydu</button><button data-b="map" aria-pressed="false">Harita</button></div>
+<div class="legend">
+<span><i style="background:var(--c-devam)"></i>Adını koruyor</span>
+<span><i style="background:var(--c-degisti)"></i>Adı değişmiş</span>
+<span><i style="background:var(--c-harabe)"></i>Harabe / terk edilmiş</span>
+<span><i style="background:var(--c-bolge)"></i>Bölge</span>
+<span><i style="background:#fff;border:2px solid #222;width:9px;height:9px"></i>Türbe</span>
+<span>Daire büyüklüğü = sahâbî sayısı</span>
+</div>
+</section>
+<aside class="side">
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" data-tab="yer">Yerler</button>
+<button role="tab" aria-selected="false" data-tab="sah">Sahâbîler</button>
+<button role="tab" aria-selected="false" data-tab="tab">Tablo</button>
+<button role="tab" aria-selected="false" data-tab="hak">Veri ve atıf</button>
+</div>
+<div class="pane" id="p-yer"></div>
+<div class="pane" id="p-sah" hidden></div>
+<div class="pane" id="p-tab" hidden></div>
+<div class="pane about" id="p-hak" hidden></div>
+</aside>
+</main>
+<footer>Uydu: Esri, Maxar, Earthstar Geographics · Harita: Esri, HERE, Garmin, © OpenStreetMap katkıcıları · Veri: CC BY-NC 4.0</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet-gesture-handling@1.2.2/dist/leaflet-gesture-handling.min.js"></script>
+<script>
+const D={"yerler":{"cilan":{"ad":"Cîlân","bugun":"Gîlân eyaleti (merkezi Reşt)","eyalet":"Gîlân","durum":"devam","madde":"1","s":"235","ll":[37.27319,49.59167],"kk":"yazar"},"deylem":{"ad":"Deylem","bugun":"Gîlân'ın dağlık kesimi","eyalet":"Gîlân","durum":"devam","madde":"1.1","s":"235-236","ll":[36.88912,49.90557],"kk":"yazar"},"taylesan":{"ad":"Taylesân","bugun":"Tâleş (Heştper / Tevaliş)","eyalet":"Gîlân","durum":"degisti","madde":"1.2","s":"236-237","ll":[37.79302,48.9027],"kk":"yazar"},"curcan":{"ad":"Cürcân","bugun":"Gonbad-e Qâbus'un 3 km batısındaki kalıntılar","eyalet":"Gülistan","durum":"devam","madde":"2","s":"237","ll":[37.26837,55.11509],"kk":"yazar"},"erdebil":{"ad":"Erdebîl","bugun":"Erdebîl","eyalet":"Erdebîl","durum":"devam","madde":"3","s":"237-238","ll":[38.24048,48.28394],"kk":"yazar"},"faris":{"ad":"Fâris","bugun":"Fars eyaleti","eyalet":"Fars","durum":"bolge","madde":"4","s":"238","ll":null,"kk":""},"siraz":{"ad":"Şîrâz","bugun":"Şîrâz","eyalet":"Fars","durum":"devam","madde":"4.1","s":"238","ll":[29.61411,52.55045],"kk":"yazar"},"sabur":{"ad":"Sâbûr","bugun":"Bîşâpûr kalıntıları (Kâzerûn'un 20 km kuzeyi)","eyalet":"Fars","durum":"harabe","madde":"4.2","s":"238-239","ll":[29.78004,51.57431],"kk":"yazar"},"kazerun":{"ad":"Kâzerûn","bugun":"Kâzerûn","eyalet":"Fars","durum":"devam","madde":"4.3","s":"239","ll":[29.61856,51.64696],"kk":"yazar"},"nubendecan":{"ad":"Nûbendecân","bugun":"Nûrâbâd (Memasenî)","eyalet":"Fars","durum":"degisti","madde":"4.4","s":"239","ll":[30.11326,51.53926],"kk":"yazar"},"istahr":{"ad":"İstahr","bugun":"Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar","eyalet":"Fars","durum":"harabe","madde":"4.5","s":"240-241","ll":[29.98079,52.90707],"kk":"yazar"},"erdesir":{"ad":"Erdeşîr-Hurre","bugun":"Fîrûzâbâd'ın 2 km kuzeybatısındaki kalıntılar (Cûr/Gûr)","eyalet":"Fars","durum":"degisti","madde":"4.6","s":"241","ll":[28.85293,52.53305],"kk":"yazar"},"hemedan":{"ad":"Hemedân","bugun":"Hemedân","eyalet":"Hemedân","durum":"devam","madde":"5","s":"241-242","ll":[34.80617,48.51989],"kk":"yazar"},"nihavend":{"ad":"Nihâvend","bugun":"Nihâvend","eyalet":"Hemedân","durum":"devam","madde":"5.1","s":"242-243","ll":[34.18991,48.36889],"kk":"yazar"},"desteba":{"ad":"Destebâ","bugun":"Hemedân, Kazvin ve Rey arasındaki bölge","eyalet":"Kazvin / Hemedân","durum":"bolge","madde":"5.2","s":"243-244","ll":[35.56281,49.70356],"kk":"yazar"},"huzistan":{"ad":"Hûzistân","bugun":"Hûzistân eyaleti","eyalet":"Hûzistân","durum":"bolge","madde":"6","s":"244","ll":null,"kk":""},"ahvaz":{"ad":"Ahvâz","bugun":"Ahvâz","eyalet":"Hûzistân","durum":"devam","madde":"6.1","s":"244-245","ll":[31.32645,48.66921],"kk":"yazar"},"tuster":{"ad":"Tüster","bugun":"Şüşter","eyalet":"Hûzistân","durum":"degisti","madde":"6.2","s":"245-246","ll":[32.05082,48.85342],"kk":"yazar"},"cundisapur":{"ad":"Cündişâpûr","bugun":"Dezfûl'ün 12 km güneyindeki kalıntılar","eyalet":"Hûzistân","durum":"harabe","madde":"6.3","s":"246","ll":[32.29118,48.51248],"kk":"yazar"},"sus":{"ad":"Sûs","bugun":"Şûş","eyalet":"Hûzistân","durum":"devam","madde":"6.4","s":"246","ll":[32.19152,48.25546],"kk":"yazar"},"errecan":{"ad":"Errecân","bugun":"Behbahân'ın 10 km kuzeydoğusundaki kalıntılar","eyalet":"Hûzistân","durum":"harabe","madde":"6.5","s":"246-247","ll":[30.68557,50.34512],"kk":"yazar"},"ramhurmuz":{"ad":"Râmhürmüz","bugun":"Râmhürmüz","eyalet":"Hûzistân","durum":"devam","madde":"-","s":"242","ll":[31.28,49.6036],"kk":"bu_calisma"},"mihrican":{"ad":"Mihricânkazef","bugun":"Dereşehr, Abdanan ve Dehlorân çevresi","eyalet":"Îlâm","durum":"harabe","madde":"7.1","s":"247","ll":[33.14349,47.38925],"kk":"yazar"},"masebezan":{"ad":"Mâsebezân","bugun":"Sîrvân kalıntıları (Serâb-ı Kelân köyü)","eyalet":"Îlâm","durum":"harabe","madde":"7.2","s":"247-248","ll":[33.57341,46.71807],"kk":"yazar"},"isfahan":{"ad":"İsfahan","bugun":"İsfahan","eyalet":"İsfahan","durum":"devam","madde":"8","s":"248-250","ll":[32.6543,51.66997],"kk":"yazar"},"kasan":{"ad":"Kâşân","bugun":"Kâşân","eyalet":"İsfahan","durum":"devam","madde":"8.1","s":"250","ll":[33.98933,51.42985],"kk":"yazar"},"kazvin":{"ad":"Kazvîn","bugun":"Kazvin","eyalet":"Kazvin","durum":"devam","madde":"9","s":"250","ll":[36.28732,50.00241],"kk":"yazar"},"kirman":{"ad":"Kirmân","bugun":"Kirmân","eyalet":"Kirmân","durum":"devam","madde":"10","s":"250-251","ll":[30.30055,57.09105],"kk":"yazar"},"sircan":{"ad":"Sîrcân","bugun":"Sîrcân","eyalet":"Kirmân","durum":"devam","madde":"10.1","s":"251","ll":[29.43942,55.68424],"kk":"yazar"},"tabeseyn":{"ad":"Tâbeseyn","bugun":"Tabes (Cuhâh) ve Girîn köyü","eyalet":"Yezd / Kirmân","durum":"harabe","madde":"10.2","s":"251-252","ll":[29.37106,56.63918],"kk":"yazar"},"kirmansah":{"ad":"Kirmânşâh","bugun":"Kirmânşâh","eyalet":"Kirmânşâh","durum":"devam","madde":"11","s":"252","ll":[34.38733,47.13224],"kk":"yazar"},"dinever":{"ad":"Dînever","bugun":"Sehne'ye bağlı Dînever","eyalet":"Kirmânşâh","durum":"devam","madde":"11.1","s":"252","ll":[34.58221,47.43487],"kk":"yazar"},"hulvan":{"ad":"Hulvân","bugun":"Serpûl-i Zehâb","eyalet":"Kirmânşâh","durum":"degisti","madde":"11.2","s":"252-253","ll":[34.46501,45.85579],"kk":"yazar"},"kum":{"ad":"Kum","bugun":"Kum","eyalet":"Kum","durum":"devam","madde":"12","s":"253","ll":[34.65881,50.87532],"kk":"yazar"},"kumis":{"ad":"Kûmis","bugun":"Dâmegân","eyalet":"Simnân","durum":"degisti","madde":"13","s":"253-254","ll":[36.16674,54.33114],"kk":"yazar"},"mukran":{"ad":"Mukrân","bugun":"Çâbahâr, Konârek, Daştiârî, Nîkşehr (İran) ve Pakistan'daki Mekrân","eyalet":"Sîstan ve Belûcistan","durum":"devam","madde":"14","s":"254-255","ll":[25.48641,60.61647],"kk":"yazar"},"nisabur":{"ad":"Nîşâbur","bugun":"Nîşâbur","eyalet":"Razavî Horasan","durum":"devam","madde":"15","s":"255-256","ll":[36.19836,58.789],"kk":"yazar"},"beyhak":{"ad":"Beyhak","bugun":"Sebzevar","eyalet":"Razavî Horasan","durum":"degisti","madde":"15.1","s":"256","ll":[36.21344,57.67934],"kk":"yazar"},"rey":{"ad":"Rey","bugun":"Tahran'ın Rey semti","eyalet":"Tahran","durum":"degisti","madde":"16","s":"256-257","ll":[35.60078,51.4457],"kk":"yazar"},"risehr":{"ad":"Rîşehr","bugun":"Bûşehr kıyısındaki kalıntılar","eyalet":"Bûşehr","durum":"degisti","madde":"17","s":"257-258","ll":[28.9012,50.82979],"kk":"yazar"},"tevvec":{"ad":"Tevvec","bugun":"Borazcan'ın kuzeyinde Deh Kaid çevresi (tahmin)","eyalet":"Bûşehr","durum":"harabe","madde":"17.1","s":"258-259","ll":[29.31202,51.18744],"kk":"yazar"},"taberistan":{"ad":"Taberistân","bugun":"Mâzenderân eyaleti (merkezi Âmul)","eyalet":"Mâzenderân","durum":"degisti","madde":"18","s":"259","ll":[36.47639,52.34841],"kk":"yazar"},"zencan":{"ad":"Zencân","bugun":"Zencân","eyalet":"Zencân","durum":"devam","madde":"19","s":"259","ll":[36.68332,48.49789],"kk":"yazar"},"ebher":{"ad":"Ebher","bugun":"Ebher kalesi kalıntıları","eyalet":"Zencân","durum":"devam","madde":"19.1","s":"259-260","ll":[36.14655,49.22898],"kk":"yazar"}},"turbeler":[{"ad":"Berâ b. Mâlik Türbesi","ll":[32.04772,48.85134],"no":29},{"ad":"Ebû Rifâa Temîm b. Esîd el-Adevî Türbesi","ll":[36.20947,57.64195],"no":38}],"sahabiler":[{"no":1,"ad":"Abbâs b. Abdulmuttalib","h":132},{"no":2,"ad":"Abbâs b. Mirdâs","h":7},{"no":3,"ad":"Abdullah b. Abbâs","h":3835},{"no":4,"ad":"Abdullah b. Abdullah b. Itbân","h":0},{"no":5,"ad":"Abdullah b. Âmir b. Kureyz","h":4},{"no":6,"ad":"Abdullah b. Amr b. Âs","h":1110},{"no":7,"ad":"Abdullah b. Büdeyl b. Verkâ","h":3},{"no":8,"ad":"Abdullah b. Ebû Evfâ","h":135},{"no":9,"ad":"Abdullah b. Hâzim es-Sülemî","h":0},{"no":10,"ad":"Abdullah b. Husayb el-Eslemî","h":1},{"no":11,"ad":"Abdullah b. Muğaffel","h":77},{"no":12,"ad":"Abdullah b. Ömer","h":2851},{"no":13,"ad":"Abdullah b. Şibl","h":4},{"no":14,"ad":"Abdullah b. Yezîd el-Hatmî","h":48},{"no":15,"ad":"Abdullah b. Zübeyr","h":212},{"no":16,"ad":"Abdurrahman b. Semüre","h":35},{"no":17,"ad":"Affân b. Habîb","h":1},{"no":18,"ad":"Ağleb b. Cuşem b. Amr","h":0},{"no":19,"ad":"Ahnef b. Kays","h":0},{"no":20,"ad":"Âiz b. Amr el-Müzenî","h":16},{"no":21,"ad":"Alâ el-Hadramî","h":22},{"no":22,"ad":"Âmir b. Süleym el-Eslemî","h":0},{"no":23,"ad":"Ammâr b. Yâsir","h":123},{"no":24,"ad":"Amr b. Ma'dîkerib b. Abdullah","h":4},{"no":25,"ad":"Arfece b. Herseme","h":0},{"no":26,"ad":"Atiyye b. Amr el-Gıfârî","h":8},{"no":27,"ad":"Avn b. Ca'fer b. Ebû Tâlib","h":0},{"no":28,"ad":"Berâ b. Âzib","h":367},{"no":29,"ad":"Berâ b. Mâlik b. Nadr el-Ensârî","h":2},{"no":30,"ad":"Bişr b. Muhtefiz","h":0},{"no":31,"ad":"Büreyde b. Husayb","h":384},{"no":32,"ad":"Cerîr b. Abdullah el-Becelî","h":117},{"no":33,"ad":"Dırâr b. Hattâb","h":6},{"no":34,"ad":"Ebû Amr el-Ensârî","h":1},{"no":35,"ad":"Ebû Berze el-Eslemî","h":79},{"no":36,"ad":"Ebû Hureyre","h":3765},{"no":37,"ad":"Ebû Mûsâ el-Eş'arî","h":437},{"no":38,"ad":"Ebû Rifâa Temîm b. Esîd el-Adevî","h":1},{"no":39,"ad":"Ebû Rimse b. Rifâa et-Teymî","h":1},{"no":40,"ad":"Ebû Bekir el-Ensârî","h":0},{"no":41,"ad":"el-Hamhâm","h":0},{"no":42,"ad":"el-Ka'kâ' b. Amr et-Temîmî","h":1},{"no":43,"ad":"Enes b. Mâlik","h":3618},{"no":44,"ad":"Eş'as b. Kays","h":9},{"no":45,"ad":"Evs b. Sa'lebe et-Teymî","h":0},{"no":46,"ad":"Gâlib b. Abdullah el-Leysî","h":1},{"no":47,"ad":"Hafs b. Ebü'l-Âs","h":0},{"no":48,"ad":"Hakem b. Amr el-Gıfârî","h":12},{"no":49,"ad":"Hakem b. Amr es-Sa'lebî","h":0},{"no":50,"ad":"Hakem b. Ebü'l-Âs","h":1},{"no":51,"ad":"Hâlid b. Ğallâb el-Kureşî","h":1},{"no":52,"ad":"Hâlid b. Hallâd el-Ensârî","h":0},{"no":53,"ad":"Hâlid b. Zeyd el-Müzenî","h":1},{"no":54,"ad":"Harmele b. Murayta","h":0},{"no":55,"ad":"Hassân b. Câbir","h":1},{"no":56,"ad":"Hemmâm b. Zeyd b. Vâbise","h":1},{"no":57,"ad":"Herim b. Hayyân","h":1},{"no":58,"ad":"Hind b. Amr","h":1},{"no":59,"ad":"Hukeym b. Cebele","h":0},{"no":60,"ad":"Humâme ed-Devsî","h":1},{"no":61,"ad":"Huneys b. Ebü's-Sâib","h":0},{"no":62,"ad":"Huzeyfe b. Yemân","h":394},{"no":63,"ad":"Hürkûs b. Züheyr es-Sa'dî","h":0},{"no":64,"ad":"Hürkûs el-Anberî","h":0},{"no":65,"ad":"Hz. Hasan","h":149},{"no":66,"ad":"Hz. Hüseyin","h":611},{"no":67,"ad":"İsmet b. Abdullah ed-Dabbî el-Esedî","h":1},{"no":68,"ad":"İyâs b. Subeyh","h":1},{"no":69,"ad":"Ka'b b. Uyeyne","h":1},{"no":70,"ad":"Karaza b. Ka'b b. Sa'lebe","h":4},{"no":71,"ad":"Katâde b. Ebû Evfâ","h":0},{"no":72,"ad":"Katn b. Abdi Avf","h":0},{"no":73,"ad":"Kays b. Ebû Vedîa","h":0},{"no":74,"ad":"Kays b. Heysem","h":0},{"no":75,"ad":"Kays b. Mekşûh","h":0},{"no":76,"ad":"Kesîr b. Şihâb b. Husayn","h":1},{"no":77,"ad":"Kurra b. İyâs","h":43},{"no":78,"ad":"Kusem b. Abbâs","h":2},{"no":79,"ad":"Meczee b. Sevr","h":0},{"no":80,"ad":"Mihnef b. Süleym el-Ğâmidî","h":5},{"no":81,"ad":"Muğîre b. Şu'be","h":134},{"no":82,"ad":"Muhâcir b. Ziyâd el-Hârisî","h":0},{"no":83,"ad":"Muhammed b. Ca'fer b. Ebû Tâlib","h":0},{"no":84,"ad":"Muhtefiz b. Evs el-Müzenî","h":0},{"no":85,"ad":"Mücâşi' b. Mes'ûd es-Sülemî","h":4},{"no":86,"ad":"Mühelhil b. Zeyd et-Tâî","h":0},{"no":87,"ad":"Mühelleb b. Ebû Sufra","h":10},{"no":88,"ad":"Münzir b. Cârûd","h":12},{"no":89,"ad":"Nâbiğa el-Ca'dî","h":5},{"no":90,"ad":"Nu'mân b. Mukarrin el-Müzenî","h":13},{"no":91,"ad":"Nuaym b. Mukarrin","h":0},{"no":92,"ad":"Osman b. Ebü'l-Âs","h":49},{"no":93,"ad":"Râfi' b. Hadîc","h":99},{"no":94,"ad":"Rebî' b. Ziyâd","h":2},{"no":95,"ad":"Resûlullah'ın azatlısı Muhammed","h":0},{"no":96,"ad":"Rib'î b. Âmir","h":0},{"no":97,"ad":"Sa'b b. Cessâme","h":9},{"no":98,"ad":"Sa'd b. Ebû Vakkâs","h":383},{"no":99,"ad":"Sâib b. Akra'","h":0},{"no":100,"ad":"Saîd b. Âs b. Saîd","h":22},{"no":101,"ad":"Saîd b. Hureys","h":4},{"no":102,"ad":"Sehl b. Adî b. Mâlik","h":0},{"no":103,"ad":"Selmân-ı Fârisî","h":200},{"no":104,"ad":"Sevâd b. Kutbe","h":0},{"no":105,"ad":"Sevvâr b. Hemmâm","h":0},{"no":106,"ad":"Simâk b. Hareşe el-Ensârî","h":3},{"no":107,"ad":"Simâk b. Mahreme","h":0},{"no":108,"ad":"Simâk b. Ubeyd el-Absî","h":2},{"no":109,"ad":"Suhâr b. Abbâs / Ayyâş el-Abdî","h":5},{"no":110,"ad":"Süheyl b. Adî","h":0},{"no":111,"ad":"Süveyd b. Mukarrin","h":6},{"no":112,"ad":"Şihâb el-Anberî","h":0},{"no":113,"ad":"Şureyh b. Âmir b. Kays","h":0},{"no":114,"ad":"Tuleyha b. Huveylid el-Esedî","h":0},{"no":115,"ad":"Ubeydullah b. Ma'mer et-Teymî","h":2},{"no":116,"ad":"Uhbân b. Evs el-Eslemî","h":1},{"no":117,"ad":"Urve b. Zeyd et-Tâî","h":0},{"no":118,"ad":"Useyr b. Urve","h":0},{"no":119,"ad":"Utbe b. Ferkad es-Sülemî","h":6},{"no":120,"ad":"Uteybe b. Nehhâs","h":0},{"no":121,"ad":"Velîd b. Ukbe b. Ebû Muayt","h":3},{"no":122,"ad":"Zir b. Abdullah el-Fukeymî","h":0}],"b":[[1,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[2,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[3,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[4,"isfahan","fetih","","249","Hz. Ömer'in görevlendirmesiyle İsfahan'ı sulh yoluyla fethetti"],[4,"mukran","sefer","18/639","254","Mukrân'ı fetheden orduda bulundu"],[5,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[5,"istahr","fetih","29/650","240","Çetin çatışmalardan sonra İstahr'ı kesin olarak fethetti"],[5,"nisabur","fetih","31/652","255","Horasan valisi olarak Nîşâbur'u ikinci kez fethetti; Kays b. Heysem'i vali atadı"],[5,"kumis","fetih","30/651","253","Ya'kûbî'ye göre Kûmis'i fethetti"],[6,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[7,"isfahan","fetih","23/644","248","Belâzurî'ye göre İsfahan'ı fethetti (ek tabloda İsfahan iki kez yazılı)"],[7,"kirman","diger","","251","Tâbeseyn'e giderken Kirmân'a uğradı"],[7,"tabeseyn","fetih","","252","Ebû Mûsâ'nın gönderdiği harekâtla Tâbeseyn'i fethetti"],[8,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[9,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[10,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[11,"tuster","sefer","17/638","245","Tüster'in fethine katıldı; Hz. Ömer'in Basra'ya gönderdiği muallimlerdendir"],[12,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[12,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[12,"nihavend","sefer","21/642","243","Nihâvend ordusunda yer aldı"],[13,"taylesan","sefer","35/656","236-237","Velîd b. Ukbe'nin Taylesân seferinde öncü birliklerin komutanı"],[14,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[15,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[15,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[15,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[16,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[17,"nisabur","yerlesti","","255","Nîşâbur'a yerleşti"],[18,"nihavend","sehit","21/642","243","Nihâvend Savaşı'nda şehit oldu"],[19,"kirman","diger","","251","Horasan seferinde ordusuyla Kirmân'da konakladı"],[19,"isfahan","sefer","23/644","248","İsfahan fethinde öncü kuvvetlerin başında"],[19,"kasan","fetih","","250","Ebû Mûsâ'nın gönderdiği harekâtla Kâşân'ı fethetti"],[19,"nisabur","fetih","","255","Bir rivayete göre Hz. Ömer döneminde Nîşâbur'u ilk kez fethetti"],[20,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[21,"faris","fetih","","238","Bahreyn valisi olarak Fâris'in fethiyle görevlendirildi; Arfece'yi sevk etti"],[22,"nisabur","vefat","","255","Nîşâbur'a yerleşti, orada vefat etti; Mülkâbâz Mezarlığı'na defnedildi"],[23,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[24,"nihavend","vefat","21/641","243","Nihâvend Savaşı'nda yaralandı; Nihâvend köylerinden Rûze'de vefat etti"],[25,"faris","fetih","","238","Fâris sahillerine yakın bir adayı fethetti"],[26,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[27,"tuster","sehit","","245","Tüster'de şehit oldu"],[28,"cilan","fetih","","235","Kazvin'den sonra Cîlân üzerine yürüdü"],[28,"deylem","fetih","","236","Kazvin'den kuzeye ilerleyip Deylem'i fethetti"],[28,"ebher","fetih","24/645","259-260","Hanzala b. Zeyd ile Ebher Kalesi'ni kuşattı; kale sulhla alındı"],[28,"kazvin","vali","","250","Muğîre b. Şu'be tarafından Kazvin'e vali tayin edildi; şehri fethetti"],[28,"kumis","fetih","22/643","253","Rey'den sonra Kûmis'in merkezi Dâmegân'ı sulhla fethetti"],[28,"taylesan","fetih","","236","Taylesân'ı İslam topraklarına kattı"],[28,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[28,"zencan","fetih","","259","Zencân'ı fethetti"],[28,"rey","vali","22/643","257","Urve b. Zeyd ayrılırken Rey'de vekil bıraktı"],[29,"tuster","sehit","20/641","245","Tüster kalesi muhasarasında şehit oldu"],[30,"cundisapur","vali","","246","Hz. Ömer döneminde Cündişâpûr valisi"],[30,"sus","vali","","246","Hz. Ömer döneminde Sûs valisi"],[31,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[32,"nihavend","sefer","21/642","243","Hz. Ömer'in belirlediği komuta sırasında üçüncü"],[32,"hulvan","fetih","16/638","252","Hulvân'ı sulh yoluyla fethetti"],[32,"kirmansah","fetih","19/640","252","Kirmânşâh'ı sulh yoluyla fethetti"],[32,"hemedan","fetih","","241","Hemedân'ı kuşattı, alamadı; bu kuşatmada bir gözünü kaybetti"],[33,"masebezan","fetih","16/637","248","Taberî'ye göre Mâsebezân'ı fethetti"],[34,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[35,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[36,"cilan","sefer","32/653","235","Cîlân hattından Hazar kıyısı boyunca Cürcân'a ilerledi"],[36,"curcan","sefer","32/653","235, 237","Cîlân'dan Cürcân'a ilerledi; Cürcânî'nin listesinde"],[37,"dinever","fetih","21/642","252","Dînever'i fethetti"],[37,"erdesir","fetih","","241","Osman b. Ebü'l-Âs ile birlikte bölgeyi fethetti"],[37,"errecan","fetih","23/644","247","Desteğe gelmesiyle Errecân sulhla fethedildi"],[37,"isfahan","fetih","23/644","248-249","İsfahan harekâtının başkomutanı; fetihten sonra şehri ziyaret etti"],[37,"istahr","sefer","","240","İstahr'ı kuşattı ama alamadı, geri çekildi"],[37,"kum","fetih","21/642","253","Kum'u fethetti"],[37,"ahvaz","fetih","17/638","244","Ahvâz'ı ikinci kez fethetti"],[37,"masebezan","fetih","21/642","248","İsyan üzerine Mâsebezân'ı yeniden fethetti"],[37,"sus","fetih","","246","Sûs'u fethetti"],[37,"siraz","sefer","","238","Osman b. Ebü'l-Âs'a destek verdi"],[37,"tuster","fetih","17/638","245","Yaklaşık iki yıllık kuşatmadan sonra Tüster'i fethetti"],[38,"beyhak","kabir","","256","Bir rivayete göre kabri Beyhak'ta; Sebzevar'da adına türbe var (yaygın görüş: Kâbil'de şehit)"],[38,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[39,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[40,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[41,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[42,"hemedan","fetih","21/642","241","Hemedân'ı fetheden öncü kuvvetlerin komutanı"],[42,"hulvan","diger","","252-253","Fetihten sonra Hulvân'da askerî garnizon kurdu"],[43,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[44,"nihavend","sefer","21/642","243","Hz. Ömer'in belirlediği komuta sırasında beşinci"],[45,"nisabur","sefer","","255","Saîd b. Osman ile Nîşâbur'un fethine katıldı; sonra Herat'a gönderildi"],[46,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[47,"tevvec","vali","","258","Kardeşi Osman, Tevvec'in idarî ve askerî riyasetini ona bıraktı"],[48,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[49,"mukran","fetih","18/639","254","Mukrân'ı fetheden ordunun komutanı"],[50,"tevvec","fetih","19/640","258","Bir rivayete göre Tevvec'i fetheden"],[51,"isfahan","vali","","249","Hz. Osman döneminde İsfahan valisi"],[52,"isfahan","diger","","249","İsfahanlıların ondan rivayeti var; şehre uğramış veya yerleşmiş olması muhtemel"],[53,"sus","sefer","","246","Sûs'un fethinde orduda bulundu"],[54,"huzistan","sefer","","244","Hûzistân fetihlerine katıldı"],[55,"istahr","yerlesti","","241","Fetihten sonra İstahr'a yerleşti; tâbiînden Ebû Yûsuf orada ondan hadis aldı"],[56,"nisabur","vefat","","256","Bürcân'dan sonra Nîşâbur'a yerleşti, orada vefat etti"],[57,"kazerun","fetih","26/647","239","Kâzerûn'un fethini saha komutanı olarak yönetti"],[58,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[58,"kumis","sefer","22/643","254","Süveyd b. Mukarrin'in ordusunda sol kanat komutanı"],[59,"mukran","vali","","255","Hz. Osman döneminde Mukrân valisi; isyanları bastırdı"],[60,"isfahan","sehit","","249","İsfahan gazasında şehit oldu"],[61,"masebezan","vali","35/656","248","Hz. Osman şehit edildiğinde Mâsebezân valisi (kaynakta 'Hubeyş'; muhtemelen tashif)"],[62,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[62,"dinever","fetih","22/643","252","İsyan üzerine Dînever'i ikinci kez kontrol altına aldı"],[62,"erdebil","fetih","22/643","237-238","Erdebîl'i kuşattı; şehir sulhla teslim oldu"],[62,"nihavend","fetih","21/642","243","Nu'mân'ın şehadetiyle komutayı aldı, Nihâvend'i fethetti"],[62,"rey","fetih","22/643","257","Bir görüşe göre Rey'i fetheden; seferin başkomutanı"],[62,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[62,"masebezan","fetih","21/642","248","İsyan üzerine Mâsebezân'ı yeniden fethetti"],[63,"huzistan","fetih","","244","Hûzistân'ın merkezi Ahvâz'ı ilk kez fethetti"],[64,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[65,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[65,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[65,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[66,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[66,"taberistan","sefer","29/649","259","Saîd b. Âs'ın Taberistân seferine katıldı"],[67,"desteba","sefer","","244","Destebâ'nın fethinde orduda bulundu"],[68,"ahvaz","vefat","","245","Ahvâz kasabalarından Senbîl'de vefat etti"],[69,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[70,"rey","fetih","23/644","257","İsyan üzerine Rey'i yeniden kontrol altına aldı"],[71,"rey","kadi","","257","Rey kadısı; oğlu İyâs da Rey'de kadılık yaptı"],[72,"kirman","vali","","251","Abdullah b. Âmir tarafından Kirmân valisi yapıldı"],[73,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[74,"nisabur","vali","31/652","255","Abdullah b. Âmir tarafından Nîşâbur valisi tayin edildi"],[75,"nihavend","sefer","21/642","243","Nihâvend ordusunda yer aldı"],[76,"rey","vali","","236, 257","Rey valisi (Muâviye döneminde)"],[76,"taylesan","fetih","","236","Rey valisi olarak Taylesân isyanını bastırdı"],[77,"ahvaz","sehit","64/684","244","Ahvâz yakınlarında Ezârika ile savaşta şehit oldu"],[78,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[79,"tuster","sehit","","245","Tüster'in fethinde şehit oldu"],[80,"isfahan","vali","","249","Hz. Ali döneminde İsfahan valisi"],[81,"hemedan","fetih","","241","Kûfe valisi; bir görüşe göre Hemedân'ın fethini bizzat tamamladı"],[81,"nihavend","sefer","21/642","243","Hz. Ömer'in belirlediği komuta sırasında dördüncü"],[82,"tuster","sehit","","245","Tüster'de şehit oldu (bir görüşe göre Menâzir'de)"],[83,"tuster","sehit","","245","Tüster'de şehit oldu"],[84,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[85,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[85,"kirman","vali","","251","Yezdicerd'i Kirmân'a kadar takip etti; sonra Kirmân valisi oldu"],[85,"sabur","fetih","17/638","239","Sâbûr'u ilk kez fethetti"],[85,"sircan","fetih","","251","Hz. Osman döneminde Sîrcân'ı fethetti"],[85,"tevvec","fetih","23/644","259","İsyan üzerine Tevvec'i yeniden fethetti"],[86,"desteba","sefer","","244","Destebâ'nın fethinde orduda bulundu"],[87,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[88,"istahr","vali","","240","Hz. Ali döneminde İstahr valisi"],[89,"isfahan","vefat","","249","İsfahan'a yerleşti ve orada vefat etti"],[90,"ahvaz","fetih","","242","Ahvâz fethinde komutan"],[90,"curcan","diger","","","Makalenin metninde Cürcân ile bağlantısına dair açıklama yok; yalnızca ek tabloda"],[90,"isfahan","fetih","","242","İsfahan fethinde komutan"],[90,"nihavend","sehit","21/642","242","Nihâvend'de ordunun komutanı; savaşta şehit oldu"],[90,"ramhurmuz","fetih","","242","Râmhürmüz fethinde komutan"],[90,"sus","fetih","","242","Sûs fethinde komutan"],[90,"tuster","fetih","","242, 246","Tüster fethinde komutan"],[91,"rey","fetih","22/643","257","Komutasındaki ordu Rey'i fethetti"],[91,"hemedan","fetih","21/642","241","Huzeyfe'nin görevlendirmesiyle Hemedân'ı fetheden ordunun komutanı"],[92,"istahr","fetih","23/644","240","Taberî'ye göre İstahr'ı fethetti"],[92,"kazerun","fetih","26/647","239","Harekâtın başkomutanı"],[92,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[92,"erdesir","fetih","","241","Ebû Mûsâ ile birlikte bölgeyi fethetti"],[92,"nubendecan","fetih","26/647","239","Nûbendecân'ı fethetti"],[92,"sabur","fetih","26/647","239","İsyanlardan sonra Sâbûr'u yeniden fethetti"],[92,"siraz","fetih","","238","Ebû Mûsâ'nın desteğiyle Şîrâz'ı aldı"],[92,"tevvec","fetih","19/640","258","Bahreyn'den denizden geçip Tevvec'i fethetti"],[92,"errecan","fetih","23/644","247","Tevvec'ten sonra Errecân'ı hedefledi; şehir sulhla alındı"],[93,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[94,"kirman","vali","","251","Ebû Mûsâ tarafından Kirmân valisi yapıldı"],[95,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[96,"nihavend","sefer","21/642","243","Nihâvend'de ordugâhın kurulmasında rol aldı; sonra Horasan fetihlerine katıldı"],[97,"istahr","sefer","","240","İstahr muhasarasına katıldı"],[98,"deylem","diger","25/646","236","Deylem sınırındaki isyanlara müdahale etti"],[98,"rey","diger","25/646","257","Rey'deki isyanı bastırıp asayişi sağladı"],[99,"isfahan","vefat","","249","Hz. Osman döneminde İsfahan valisi; orada vefat etti"],[99,"mihrican","fetih","","247","Mihricânkazef'i fethetti (bir görüşe göre Mencûf b. Sevr'in ordusunda)"],[99,"nihavend","sefer","21/642","243","Nihâvend ordusunda yer aldı"],[100,"curcan","fetih","30/651","237","Cürcân'ı yeniden fethetti"],[100,"deylem","diger","","236","Kûfe valisi olarak Deylem'e intikal etti"],[100,"kazvin","vali","","250","Kazvin valisi; şehrin imarına katkıda bulundu"],[100,"taberistan","fetih","29/649","259","Taberistân seferini başlattı, bölgeyi aldı"],[101,"nisabur","liste","","256","Hâkim en-Nîsâbûrî'nin Nîşâbur'a gelen 27 sahâbî listesinde"],[102,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[102,"kirman","fetih","","251","Ebû Mûsâ'ya verilen talimatla Kirmân'ı fethetti"],[103,"cilan","sefer","32/653","235","Cîlân hattından Cürcân'a ilerledi"],[103,"curcan","sefer","32/653","235","Cîlân'dan Cürcân'a ilerledi"],[103,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[104,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[105,"risehr","fetih","","258","Rîşehr üzerine giden birliklerin komutanı (tabloda 'Bûşehr')"],[106,"desteba","vali","","242, 244","Destebâ sınır karakollarını idare etti"],[106,"hemedan","sefer","","242","Hemedân fetihlerine katıldı; sonra Azerbaycan'a geçti"],[107,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[107,"desteba","sefer","","244","Destebâ'nın fethinde orduda bulundu"],[107,"kumis","sefer","22/643","253-254","Süveyd b. Mukarrin'in öncü kuvvetlerinin komutanı"],[108,"desteba","sefer","","244","Destebâ'nın fethinde orduda bulundu"],[108,"hemedan","sefer","","242","Hemedân fethine katıldı"],[109,"mukran","sefer","18/639","254","Mukrân seferine katıldı; fetih haberini Medine'ye götürdü"],[110,"mukran","sefer","18/639","254","Mukrân'ı fetheden orduda bulundu"],[111,"kumis","fetih","22/643","253","Hz. Ömer'in talimatıyla Kûmis üzerine sefere çıktı"],[111,"curcan","fetih","22/643","237","Cürcân'ı barış yoluyla fethetti"],[112,"tuster","sefer","17/638","246","Tüster'in fethine katıldı"],[113,"ahvaz","sehit","17/638","244","Ahvâz üzerine yaptığı seferde şehit oldu"],[114,"kazvin","diger","","250","Kazvin'e yerleştirilen 500 kişilik garnizonda bulundu"],[114,"nihavend","sehit","21/642","243","Nihâvend Savaşı'nda şehit oldu"],[115,"istahr","sehit","29/650","240","İstahr muharebesinde öncü birlik komutanı; şehit oldu"],[115,"sabur","fetih","29/650","239","Sâbûr'u yeniden kontrol altına aldı"],[116,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[117,"rey","fetih","22/643","257","Rey'i sulh yoluyla aldı"],[118,"nihavend","sehit","21/642","243","Nihâvend'de şehit oldu"],[119,"isfahan","liste","","249-250","İsfahan'a giden ve orada bulunan sahâbîler listesinde"],[119,"faris","sefer","","238","Arfece'yi desteklemek için gönderilen ordunun komutanı"],[120,"hulvan","vali","","253","Hz. Osman döneminde Hulvân valisi"],[120,"curcan","liste","","237","Cürcânî'nin (Târîhu Cürcân) Cürcân'a uğrayan sahâbîler listesinde"],[120,"kumis","sefer","22/643","254","Süveyd b. Mukarrin'in ordusunda sağ kanat komutanı"],[121,"cilan","sefer","","235","Kazvin ve Azerbaycan seferlerinde Cîlân'a intikal etti"],[121,"deylem","fetih","","236","Kazvin ve Deylem'e sefer düzenledi"],[121,"taylesan","fetih","35/656","236-237","Antlaşmayı bozan Taylesân'a sefer düzenledi"],[122,"cundisapur","fetih","18/639","246","Cündişâpûr kuşatmasını yönetti; sulhla alındı"]],"rol":{"fetih":"Fetih / komuta","sefer":"Sefere katıldı","vali":"Valilik / idare","kadi":"Kadılık","sehit":"Şehit oldu","vefat":"Vefat etti","yerlesti":"Yerleşti","kabir":"Kabri","liste":"Yerel tarihte adı geçer","diger":"Diğer"},"durum":{"devam":"Adını koruyor","degisti":"Adı değişmiş","harabe":"Harabe / terk edilmiş","bolge":"Bölge adı"}};
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tr=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[ʿʾ'’‘`]/g,'').replace(/ı/g,'i');
+const Y=D.yerler, SA=Object.fromEntries(D.sahabiler.map(s=>[s.no,s]));
+const B=D.b.map(([no,y,rol,yil,s,not])=>({no,y,rol,yil,s,not}));
+const byY={},byS={};B.forEach(b=>{(byY[b.y]??=[]).push(b);(byS[b.no]??=[]).push(b)});
+const COL={devam:'#0d6b5b',degisti:'#2f63b0',harabe:'#b5562b',bolge:'#7a5aa6'};
+const ROLS=Object.keys(D.rol);
+let act=new Set(ROLS);           // active role filter
+let sel=null;                    // {t:'y'|'s', id}
+$('#st-s').textContent=D.sahabiler.length;$('#st-y').textContent=Object.keys(Y).length;$('#st-b').textContent=B.length;
+
+// ---------- map
+const map=L.map('map',{zoomSnap:.5,gestureHandling:true,minZoom:4,maxZoom:18}).setView([32.6,52.5],5);
+const sat=L.layerGroup([
+ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,maxNativeZoom:18,attribution:'Esri, Maxar, Earthstar Geographics'}),
+ L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,maxNativeZoom:18,opacity:.8})]).addTo(map);
+const plain=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,maxNativeZoom:18,attribution:'Esri, HERE, Garmin, © OpenStreetMap'});
+document.querySelector('.basesw').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const s=b.dataset.b==='sat';if(s){map.removeLayer(plain);sat.addTo(map)}else{map.removeLayer(sat);plain.addTo(map)}document.querySelectorAll('.basesw button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+L.control.scale({imperial:false}).addTo(map);
+const mk={};
+const rad=n=>5+Math.sqrt(n)*3.2;
+for(const [id,y] of Object.entries(Y)){
+ if(!y.ll)continue;
+ const m=L.circleMarker(y.ll,{radius:rad((byY[id]||[]).length),color:'#fff',weight:2,fillColor:COL[y.durum],fillOpacity:.9});
+ m.bindTooltip(y.ad,{permanent:true,direction:'right',offset:[6,0],className:'lbl'});
+ m.on('click',()=>go({t:'y',id}));
+ m.addTo(map);mk[id]=m;
+}
+D.turbeler.forEach(t=>L.circleMarker(t.ll,{radius:5,color:'#222',weight:2,fillColor:'#fff',fillOpacity:1}).bindTooltip(t.ad).on('click',()=>go({t:'s',id:t.no})).addTo(map));
+const yerHas=id=>(byY[id]||[]).some(b=>act.has(b.rol));
+function paint(){
+ const hiS=sel&&sel.t==='s'?new Set(byS[sel.id].map(b=>b.y)):null;
+ for(const [id,m] of Object.entries(mk)){
+  const on=hiS?hiS.has(id):sel&&sel.t==='y'?sel.id===id:false;
+  const vis=hiS?hiS.has(id):yerHas(id);
+  m.setStyle({fillOpacity:vis?.9:.15,opacity:vis?1:.25,weight:on?4:2,color:on?'#ffcf3f':'#fff'});
+  const tt=m.getTooltip();tt.getElement()?.classList.toggle('on',on);
+  if(tt.getElement())tt.getElement().style.opacity=vis?1:.35;
+ }
+}
+function declutter(){
+ const ord=Object.values(mk).sort((a,b)=>(byY[b._yid]||[]).length-(byY[a._yid]||[]).length);
+ const keep=[];const hs=sel&&sel.t==='s'?new Set(byS[sel.id].map(b=>b.y)):sel&&sel.t==='y'?new Set([sel.id]):null;
+ if(hs)ord.sort((a,b)=>hs.has(b._yid)-hs.has(a._yid));
+ ord.forEach(m=>{const e=m.getTooltip()?.getElement();if(!e)return;e.style.visibility='';const r=e.getBoundingClientRect();
+  const hit=keep.some(k=>!(r.right<k.left-2||r.left>k.right+2||r.bottom<k.top-1||r.top>k.bottom+1));
+  if(hit)e.style.visibility='hidden';else keep.push(r)});
+}
+map.on('zoomend moveend',()=>requestAnimationFrame(declutter));
+
+// ---------- tabs
+const tabs=[...document.querySelectorAll('.tabs button')];
+function tab(n){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===n));document.querySelectorAll('.pane').forEach(p=>p.hidden=p.id!=='p-'+n)}
+tabs.forEach(b=>b.onclick=()=>{tab(b.dataset.tab);if(b.dataset.tab!=='yer'&&b.dataset.tab!=='sah')return;})
+
+const badge=r=>`<span class="badge b-${r}">${esc(D.rol[r])}</span>`;
+const roleChips=()=>`<div class="fl">Rol süzgeci · bir role tıklayın, birkaçını ekleyin</div><div class="chips" id="rc"><button class="chip" data-r="*" aria-pressed="${act.size===ROLS.length}">Hepsi</button>${ROLS.map(r=>`<button class="chip" data-r="${r}" aria-pressed="${act.size<ROLS.length&&act.has(r)}">${esc(D.rol[r])}</button>`).join('')}</div>`;
+
+// ---------- place list / card
+let qy='',qs='',sortS='ad';
+function listYer(){
+ const rows=Object.entries(Y).filter(([id,y])=>!qy||tr(y.ad+' '+y.bugun+' '+y.eyalet).includes(tr(qy)))
+  .sort((a,b)=>(byY[b[0]]||[]).length-(byY[a[0]]||[]).length||a[1].ad.localeCompare(b[1].ad,'tr'));
+ return `<input class="search" id="qy" type="search" placeholder="Yer ara: Rey, Tahran, Fars…" value="${esc(qy)}" aria-label="Yer ara">${roleChips()}
+ <ul class="list">${rows.map(([id,y])=>{const n=(byY[id]||[]).filter(b=>act.has(b.rol)).length;return `<li><button data-y="${id}" style="opacity:${n?1:.45}"><span style="display:flex"><span class="dot" style="background:${COL[y.durum]}"></span><span>${esc(y.ad)}<br><small>${esc(y.bugun)}</small></span></span><small>${n} sahâbî</small></button></li>`}).join('')}</ul>`;
+}
+function cardYer(id){
+ const y=Y[id];const bs=(byY[id]||[]).slice().sort((a,b)=>a.no-b.no);
+ const grp={};bs.forEach(b=>(grp[b.rol]??=[]).push(b));
+ return `<button class="back" data-back>← Bütün yerler</button><div class="card">
+ <h2>${esc(y.ad)}</h2><p class="sub">${esc(y.bugun)}</p>
+ <dl class="meta"><dt>Eyalet</dt><dd>${esc(y.eyalet)}</dd><dt>Durum</dt><dd>${esc(D.durum[y.durum])}</dd><dt>Makalede</dt><dd>Madde ${esc(y.madde)}, s. ${esc(y.s)}</dd><dt>Konum</dt><dd>${y.ll?(y.kk==='yazar'?'Yazarın haritasından':'Bu çalışmada eklendi (makalenin haritasında yok)')+` · ${y.ll[0].toFixed(4)}, ${y.ll[1].toFixed(4)}`:'Bölge adı; haritada nokta yok'}</dd></dl>
+ <div class="fl">${bs.length} sahâbî</div>
+ ${ROLS.filter(r=>grp[r]&&r!=='liste').map(r=>grp[r].map(b=>`<div class="ev"><div class="t"><button data-s="${b.no}">${esc(SA[b.no].ad)}</button>${badge(b.rol)}${b.yil?`<span class="src">${esc(b.yil)}</span>`:''}</div>${b.not?`<p>${esc(b.not)}</p>`:''}${b.s?`<div class="src">Makale s. ${esc(b.s)}</div>`:''}</div>`).join('')).join('')}
+ ${grp.liste?`<div class="ev"><div class="t">${badge('liste')}<span class="src">${grp.liste.length} sahâbî</span></div><p>${esc(grp.liste[0].not)}: ${grp.liste.map(b=>`<button class="lk" data-s="${b.no}">${esc(SA[b.no].ad)}</button>`).join(', ')}</p><div class="src">Makale s. ${esc(grp.liste[0].s)}</div></div>`:''}
+ <div class="dl"><a class="btn" href="#yer=${id}" data-copy>Bu sayfanın bağlantısı</a></div></div>`;
+}
+// ---------- sahabi list / card
+function listSah(){
+ let rows=D.sahabiler.filter(s=>!qs||tr(s.ad).includes(tr(qs))).filter(s=>byS[s.no].some(b=>act.has(b.rol)));
+ rows.sort(sortS==='ad'?(a,b)=>a.no-b.no:sortS==='h'?(a,b)=>b.h-a.h:(a,b)=>byS[b.no].length-byS[a.no].length);
+ return `<input class="search" id="qs" type="search" placeholder="Sahâbî ara: Berâ, Huzeyfe…" value="${esc(qs)}" aria-label="Sahâbî ara">${roleChips()}
+ <div class="fl">Sırala</div><div class="chips" id="ss">${[['ad','Alfabetik'],['y','Yer sayısı'],['h','Hadis sayısı']].map(([k,l])=>`<button class="chip" data-o="${k}" aria-pressed="${sortS===k}">${l}</button>`).join('')}</div>
+ <div class="src" style="margin-bottom:4px">${rows.length} sahâbî</div>
+ <ul class="list">${rows.map(s=>`<li><button data-s="${s.no}"><span>${esc(s.ad)}</span><small>${byS[s.no].length} yer · ${s.h} hadis</small></button></li>`).join('')}</ul>`;
+}
+function cardSah(no){
+ const s=SA[no];const bs=byS[no];const t=D.turbeler.find(x=>x.no===no);
+ return `<button class="back" data-back>← Bütün sahâbîler</button><div class="card">
+ <h2>${esc(s.ad)}</h2><p class="sub">Ek tabloda ${no}. sıra · rivayet ettiği hadis sayısı: ${s.h}</p>
+ <div class="fl">${bs.length} yer</div>
+ ${bs.map(b=>`<div class="ev"><div class="t"><button data-y="${b.y}">${esc(Y[b.y].ad)}</button>${badge(b.rol)}${b.yil?`<span class="src">${esc(b.yil)}</span>`:''}</div>${b.not?`<p>${esc(b.not)}</p>`:''}${b.s?`<div class="src">Makale s. ${esc(b.s)}</div>`:''}</div>`).join('')}
+ ${t?`<div class="note">Türbe: ${esc(t.ad)} (haritada beyaz nokta)</div>`:''}
+ <div class="note">Haritada bu sahâbînin bulunduğu yerler vurgulanır. Sıra makaledeki bölümlere göredir, bir güzergâh değildir.</div>
+ <div class="dl"><a class="btn" href="#s=${no}" data-copy>Bu sayfanın bağlantısı</a></div></div>`;
+}
+// ---------- table
+let tsort=['no',1];
+function table(){
+ const cols=[['no','No'],['ad','Sahâbî'],['yer','Yer'],['rol','Rol'],['yil','Yıl'],['s','Sayfa']];
+ const rows=B.filter(b=>act.has(b.rol)).map(b=>({no:b.no,ad:SA[b.no].ad,yer:Y[b.y].ad,rol:D.rol[b.rol],yil:b.yil,s:b.s,y:b.y}));
+ const [k,d]=tsort;rows.sort((a,b)=>(typeof a[k]==='number'?a[k]-b[k]:String(a[k]).localeCompare(String(b[k]),'tr'))*d);
+ return `${roleChips()}<div class="src">${rows.length} bağlantı · başlığa tıklayarak sıralayın</div>
+ <table><thead><tr>${cols.map(([c,l])=>`<th aria-sort="none" data-k="${c}">${l}</th>`).join('')}</tr></thead><tbody>
+ ${rows.map(r=>`<tr><td class="n">${r.no}</td><td><a href="#s=${r.no}">${esc(r.ad)}</a></td><td><a href="#yer=${r.y}">${esc(r.yer)}</a></td><td>${esc(r.rol)}</td><td>${esc(r.yil)}</td><td>${esc(r.s)}</td></tr>`).join('')}</tbody></table>`;
+}
+// ---------- about
+$('#p-hak').innerHTML=`
+<h3>Veriyi indirin</h3>
+<div class="dl"><a href="veri/yerler.csv" download>yerler.csv</a><a href="veri/sahabiler.csv" download>sahabiler.csv</a><a href="veri/baglantilar.csv" download>baglantilar.csv</a><a href="veri/yerler.geojson" download>yerler.geojson</a></div>
+<p>CSV dosyaları UTF-8 (BOM) kodludur; Excel doğrudan açar. GeoJSON doğrudan QGIS'e yüklenir. Alanların açıklaması depodaki README dosyasındadır.</p>
+<h3>Makaleye atıf</h3>
+<div class="cite">Alpkıray, Abdulcelil. “İran Coğrafyasındaki Sahâbe Hareketliliğinin Dijital Konumlandırması”. <i>Akademik Siyer Dergisi</i> 14 (Aralık 2026), 230-271. <a href="https://doi.org/10.47169/samer.1983044">https://doi.org/10.47169/samer.1983044</a></div>
+<h3>Veri setine atıf</h3>
+<div class="cite">Alpkıray, Abdulcelil. <i>İran Coğrafyası Dijital Sahâbe Atlası</i> [veri seti]. 2026. https://alpkiraym.github.io/iran-sahabe-atlasi/</div>
+<h3>Nasıl hazırlandı</h3>
+<ul>
+<li>Sahâbî–yer eşleşmeleri ve hadis sayıları makalenin ek tablosundan (s. 267-271) alındı. Ek tabloda olmayan bir bağlantı eklenmedi.</li>
+<li>Her bağlantının rolü, yılı ve notu makalenin metninden çıkarıldı ve sayfası yazıldı. Metinde açıklaması bulunmayan bağlantıda not boş bırakıldı.</li>
+<li>Koordinatlar yazarın Google Haritalarım'daki "İran Coğrafyası Dijital Sahabe Atlası" haritasından alındı. Yazarın haritasında olmayan Râmhürmüz'e bugünkü şehrin konumu verildi; Fâris ve Hûzistân bölge adı olduğu için nokta olarak gösterilmedi.</li>
+<li>"Yerel tarihte adı geçer" rolü, sahâbînin Hâkim en-Nîsâbûrî, Ebû Nuaym/Ebu'ş-Şeyh veya Cürcânî'nin listelerinde anılması demektir; yaptığı iş ayrıca belirtilmemiştir.</li>
+</ul>
+<h3>Makaleyle karşılaştırma notları</h3>
+<ul>
+<li>İsfahan: makale 22 sahâbî der. Ek tabloda Abdullah b. Büdeyl'in satırında İsfahan iki kez yazılıdır; tekrar sayılmayınca 21 olur.</li>
+<li>Cürcân: makale 16 sahâbî der; ek tabloda Cürcân'la eşleşen 15 farklı ad vardır.</li>
+<li>Ek tabloda Nu'mân b. Mukarrin için Cürcân ve Râmhürmüz geçer. Râmhürmüz makalenin 43 yeri arasında sayılmaz; Cürcân bağlantısına metinde açıklama yoktur.</li>
+<li>Sonuç bölümündeki listelerde Erdeşîr-Hurre hem "adı değişen" hem "harabe" yerler arasındadır. Burada "adı değişmiş" olarak işaretlendi.</li>
+</ul>
+<h3>Lisans</h3>
+<p>Makale CC BY-NC 4.0 lisanslıdır; bu veri seti de aynı lisansla, kaynak gösterilerek ve ticari olmayan amaçla kullanılabilir.</p>`;
+
+// ---------- render & routing
+function render(){
+ const py=$('#p-yer'),ps=$('#p-sah');
+ py.innerHTML=sel&&sel.t==='y'?cardYer(sel.id):listYer();
+ ps.innerHTML=sel&&sel.t==='s'?cardSah(sel.id):listSah();
+ $('#p-tab').innerHTML=table();
+ paint();requestAnimationFrame(declutter);
+}
+function go(s,{fly=true,push=true}={}){
+ sel=s;
+ if(push)history.replaceState(null,'',s?(s.t==='y'?'#yer='+s.id:'#s='+s.id):location.pathname);
+ render();
+ if(s){tab(s.t==='y'?'yer':'sah');
+  if(fly){if(s.t==='y'&&Y[s.id].ll)map.flyTo(Y[s.id].ll,Math.max(map.getZoom(),7),{duration:.8});
+   if(s.t==='s'){const pts=byS[s.id].map(b=>Y[b.y].ll).filter(Boolean);if(pts.length===1)map.flyTo(pts[0],7,{duration:.8});else if(pts.length)map.flyToBounds(pts,{padding:[50,50],maxZoom:8,duration:.8})}}
+  if(innerWidth<1000)document.querySelector('.side').scrollIntoView({behavior:'smooth',block:'start'});
+ }
+}
+document.querySelector('.side').addEventListener('click',e=>{
+ const t=e.target;
+ const y=t.closest('[data-y]'),s=t.closest('[data-s]');
+ if(y){go({t:'y',id:y.dataset.y});return}
+ if(s){go({t:'s',id:+s.dataset.s});return}
+ if(t.closest('[data-back]')){go(null,{fly:false});return}
+ const r=t.closest('[data-r]');if(r){const k=r.dataset.r;if(k==='*')act=new Set(ROLS);else if(act.size===ROLS.length){act=new Set([k])}else if(act.has(k)){act.delete(k);if(!act.size)act=new Set(ROLS)}else act.add(k);render();return}
+ const o=t.closest('[data-o]');if(o){sortS=o.dataset.o;render();return}
+ const th=t.closest('th[data-k]');if(th){tsort=[th.dataset.k,tsort[0]===th.dataset.k?-tsort[1]:1];render();tab('tab');return}
+ const a=t.closest('a[href^="#"]');if(a){e.preventDefault();if(a.hasAttribute('data-copy')){const u=location.href.split('#')[0]+a.getAttribute('href');navigator.clipboard?.writeText(u).then(()=>{a.textContent='Bağlantı kopyalandı'},()=>{});return}fromHash(a.getAttribute('href'))}
+});
+document.querySelector('.side').addEventListener('input',e=>{
+ if(e.target.id==='qy'){qy=e.target.value;const p=e.target.selectionStart;$('#p-yer').innerHTML=listYer();const i=$('#qy');i.focus();i.setSelectionRange(p,p)}
+ if(e.target.id==='qs'){qs=e.target.value;const p=e.target.selectionStart;$('#p-sah').innerHTML=listSah();const i=$('#qs');i.focus();i.setSelectionRange(p,p)}
+});
+function fromHash(h){const m=(h||'').match(/^#(yer|s)=(.+)$/);if(m){if(m[1]==='yer'&&Y[m[2]])go({t:'y',id:m[2]});else if(m[1]==='s'&&SA[+m[2]])go({t:'s',id:+m[2]})}}
+window.addEventListener('hashchange',()=>fromHash(location.hash));
+render();
+if(location.hash)fromHash(location.hash);else map.fitBounds(Object.values(Y).filter(y=>y.ll).map(y=>y.ll),{padding:[20,20]});
+})();
+</script>
+</body>
+</html>

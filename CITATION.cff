@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Bu veri setini kullanırsanız lütfen hem veri setine hem makaleye atıf yapın."
+title: "İran Coğrafyası Dijital Sahâbe Atlası"
+type: dataset
+authors:
+  - family-names: "Alpkıray"
+    given-names: "Abdulcelil"
+license: CC-BY-NC-4.0
+url: "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+repository-code: "https://github.com/alpkiraym/iran-sahabe-atlasi"
+keywords: [hadis, sahâbe, İran, tarihî coğrafya, dijital beşerî bilimler, GIS]
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alpkıray"
+      given-names: "Abdulcelil"
+  title: "İran Coğrafyasındaki Sahâbe Hareketliliğinin Dijital Konumlandırması"
+  journal: "Akademik Siyer Dergisi"
+  issue: "14"
+  year: 2026
+  month: 12
+  start: 230
+  end: 271
+  doi: "10.47169/samer.1983044"
