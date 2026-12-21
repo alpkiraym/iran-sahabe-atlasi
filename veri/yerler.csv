@@ -1,0 +1,45 @@
+﻿yer_id,ad,bugunku_karsilik,eyalet,durum,makale_madde,makale_sayfa,enlem,boylam,konum_kaynagi,sahabi_sayisi
+cilan,Cîlân,Gîlân eyaleti (merkezi Reşt),Gîlân,devam,1,235,37.27319,49.59167,yazar,4
+deylem,Deylem,Gîlân'ın dağlık kesimi,Gîlân,devam,1.1,235-236,36.88912,49.90557,yazar,4
+taylesan,Taylesân,Tâleş (Heştper / Tevaliş),Gîlân,degisti,1.2,236-237,37.79302,48.9027,yazar,4
+curcan,Cürcân,Gonbad-e Qâbus'un 3 km batısındaki kalıntılar,Gülistan,devam,2,237,37.26837,55.11509,yazar,15
+erdebil,Erdebîl,Erdebîl,Erdebîl,devam,3,237-238,38.24048,48.28394,yazar,1
+faris,Fâris,Fars eyaleti,Fars,bolge,4,238,,,,3
+siraz,Şîrâz,Şîrâz,Fars,devam,4.1,238,29.61411,52.55045,yazar,2
+sabur,Sâbûr,Bîşâpûr kalıntıları (Kâzerûn'un 20 km kuzeyi),Fars,harabe,4.2,238-239,29.78004,51.57431,yazar,3
+kazerun,Kâzerûn,Kâzerûn,Fars,devam,4.3,239,29.61856,51.64696,yazar,2
+nubendecan,Nûbendecân,Nûrâbâd (Memasenî),Fars,degisti,4.4,239,30.11326,51.53926,yazar,1
+istahr,İstahr,Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar,Fars,harabe,4.5,240-241,29.98079,52.90707,yazar,7
+erdesir,Erdeşîr-Hurre,Fîrûzâbâd'ın 2 km kuzeybatısındaki kalıntılar (Cûr/Gûr),Fars,degisti,4.6,241,28.85293,52.53305,yazar,2
+hemedan,Hemedân,Hemedân,Hemedân,devam,5,241-242,34.80617,48.51989,yazar,6
+nihavend,Nihâvend,Nihâvend,Hemedân,devam,5.1,242-243,34.18991,48.36889,yazar,13
+desteba,Destebâ,"Hemedân, Kazvin ve Rey arasındaki bölge",Kazvin / Hemedân,bolge,5.2,243-244,35.56281,49.70356,yazar,5
+huzistan,Hûzistân,Hûzistân eyaleti,Hûzistân,bolge,6,244,,,,2
+ahvaz,Ahvâz,Ahvâz,Hûzistân,devam,6.1,244-245,31.32645,48.66921,yazar,5
+tuster,Tüster,Şüşter,Hûzistân,degisti,6.2,245-246,32.05082,48.85342,yazar,14
+cundisapur,Cündişâpûr,Dezfûl'ün 12 km güneyindeki kalıntılar,Hûzistân,harabe,6.3,246,32.29118,48.51248,yazar,2
+sus,Sûs,Şûş,Hûzistân,devam,6.4,246,32.19152,48.25546,yazar,4
+errecan,Errecân,Behbahân'ın 10 km kuzeydoğusundaki kalıntılar,Hûzistân,harabe,6.5,246-247,30.68557,50.34512,yazar,2
+ramhurmuz,Râmhürmüz,Râmhürmüz,Hûzistân,devam,-,242,31.28,49.6036,bu_calisma,1
+mihrican,Mihricânkazef,"Dereşehr, Abdanan ve Dehlorân çevresi",Îlâm,harabe,7.1,247,33.14349,47.38925,yazar,1
+masebezan,Mâsebezân,Sîrvân kalıntıları (Serâb-ı Kelân köyü),Îlâm,harabe,7.2,247-248,33.57341,46.71807,yazar,4
+isfahan,İsfahan,İsfahan,İsfahan,devam,8,248-250,32.6543,51.66997,yazar,21
+kasan,Kâşân,Kâşân,İsfahan,devam,8.1,250,33.98933,51.42985,yazar,1
+kazvin,Kazvîn,Kazvin,Kazvin,devam,9,250,36.28732,50.00241,yazar,3
+kirman,Kirmân,Kirmân,Kirmân,devam,10,250-251,30.30055,57.09105,yazar,6
+sircan,Sîrcân,Sîrcân,Kirmân,devam,10.1,251,29.43942,55.68424,yazar,1
+tabeseyn,Tâbeseyn,Tabes (Cuhâh) ve Girîn köyü,Yezd / Kirmân,harabe,10.2,251-252,29.37106,56.63918,yazar,1
+kirmansah,Kirmânşâh,Kirmânşâh,Kirmânşâh,devam,11,252,34.38733,47.13224,yazar,1
+dinever,Dînever,Sehne'ye bağlı Dînever,Kirmânşâh,devam,11.1,252,34.58221,47.43487,yazar,2
+hulvan,Hulvân,Serpûl-i Zehâb,Kirmânşâh,degisti,11.2,252-253,34.46501,45.85579,yazar,3
+kum,Kum,Kum,Kum,devam,12,253,34.65881,50.87532,yazar,1
+kumis,Kûmis,Dâmegân,Simnân,degisti,13,253-254,36.16674,54.33114,yazar,6
+mukran,Mukrân,"Çâbahâr, Konârek, Daştiârî, Nîkşehr (İran) ve Pakistan'daki Mekrân",Sîstan ve Belûcistan,devam,14,254-255,25.48641,60.61647,yazar,5
+nisabur,Nîşâbur,Nîşâbur,Razavî Horasan,devam,15,255-256,36.19836,58.789,yazar,30
+beyhak,Beyhak,Sebzevar,Razavî Horasan,degisti,15.1,256,36.21344,57.67934,yazar,1
+rey,Rey,Tahran'ın Rey semti,Tahran,degisti,16,256-257,35.60078,51.4457,yazar,8
+risehr,Rîşehr,Bûşehr kıyısındaki kalıntılar,Bûşehr,degisti,17,257-258,28.9012,50.82979,yazar,1
+tevvec,Tevvec,Borazcan'ın kuzeyinde Deh Kaid çevresi (tahmin),Bûşehr,harabe,17.1,258-259,29.31202,51.18744,yazar,4
+taberistan,Taberistân,Mâzenderân eyaleti (merkezi Âmul),Mâzenderân,degisti,18,259,36.47639,52.34841,yazar,8
+zencan,Zencân,Zencân,Zencân,devam,19,259,36.68332,48.49789,yazar,1
+ebher,Ebher,Ebher kalesi kalıntıları,Zencân,devam,19.1,259-260,36.14655,49.22898,yazar,1

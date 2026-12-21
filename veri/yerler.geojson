@@ -1,0 +1,1126 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.59167,
+     37.27319
+    ]
+   },
+   "properties": {
+    "yer_id": "cilan",
+    "ad": "Cîlân",
+    "bugunku_karsilik": "Gîlân eyaleti (merkezi Reşt)",
+    "eyalet": "Gîlân",
+    "durum": "devam",
+    "makale_sayfa": "235",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28,
+     36,
+     103,
+     121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.90557,
+     36.88912
+    ]
+   },
+   "properties": {
+    "yer_id": "deylem",
+    "ad": "Deylem",
+    "bugunku_karsilik": "Gîlân'ın dağlık kesimi",
+    "eyalet": "Gîlân",
+    "durum": "devam",
+    "makale_sayfa": "235-236",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28,
+     98,
+     100,
+     121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9027,
+     37.79302
+    ]
+   },
+   "properties": {
+    "yer_id": "taylesan",
+    "ad": "Taylesân",
+    "bugunku_karsilik": "Tâleş (Heştper / Tevaliş)",
+    "eyalet": "Gîlân",
+    "durum": "degisti",
+    "makale_sayfa": "236-237",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     13,
+     28,
+     76,
+     121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.11509,
+     37.26837
+    ]
+   },
+   "properties": {
+    "yer_id": "curcan",
+    "ad": "Cürcân",
+    "bugunku_karsilik": "Gonbad-e Qâbus'un 3 km batısındaki kalıntılar",
+    "eyalet": "Gülistan",
+    "durum": "devam",
+    "makale_sayfa": "237",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     8,
+     12,
+     15,
+     36,
+     58,
+     62,
+     65,
+     66,
+     90,
+     100,
+     103,
+     104,
+     107,
+     111,
+     120
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.28394,
+     38.24048
+    ]
+   },
+   "properties": {
+    "yer_id": "erdebil",
+    "ad": "Erdebîl",
+    "bugunku_karsilik": "Erdebîl",
+    "eyalet": "Erdebîl",
+    "durum": "devam",
+    "makale_sayfa": "237-238",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.55045,
+     29.61411
+    ]
+   },
+   "properties": {
+    "yer_id": "siraz",
+    "ad": "Şîrâz",
+    "bugunku_karsilik": "Şîrâz",
+    "eyalet": "Fars",
+    "durum": "devam",
+    "makale_sayfa": "238",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37,
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.57431,
+     29.78004
+    ]
+   },
+   "properties": {
+    "yer_id": "sabur",
+    "ad": "Sâbûr",
+    "bugunku_karsilik": "Bîşâpûr kalıntıları (Kâzerûn'un 20 km kuzeyi)",
+    "eyalet": "Fars",
+    "durum": "harabe",
+    "makale_sayfa": "238-239",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     85,
+     92,
+     115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.64696,
+     29.61856
+    ]
+   },
+   "properties": {
+    "yer_id": "kazerun",
+    "ad": "Kâzerûn",
+    "bugunku_karsilik": "Kâzerûn",
+    "eyalet": "Fars",
+    "durum": "devam",
+    "makale_sayfa": "239",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     57,
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.53926,
+     30.11326
+    ]
+   },
+   "properties": {
+    "yer_id": "nubendecan",
+    "ad": "Nûbendecân",
+    "bugunku_karsilik": "Nûrâbâd (Memasenî)",
+    "eyalet": "Fars",
+    "durum": "degisti",
+    "makale_sayfa": "239",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.90707,
+     29.98079
+    ]
+   },
+   "properties": {
+    "yer_id": "istahr",
+    "ad": "İstahr",
+    "bugunku_karsilik": "Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar",
+    "eyalet": "Fars",
+    "durum": "harabe",
+    "makale_sayfa": "240-241",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     5,
+     37,
+     55,
+     88,
+     92,
+     97,
+     115
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.53305,
+     28.85293
+    ]
+   },
+   "properties": {
+    "yer_id": "erdesir",
+    "ad": "Erdeşîr-Hurre",
+    "bugunku_karsilik": "Fîrûzâbâd'ın 2 km kuzeybatısındaki kalıntılar (Cûr/Gûr)",
+    "eyalet": "Fars",
+    "durum": "degisti",
+    "makale_sayfa": "241",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37,
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.51989,
+     34.80617
+    ]
+   },
+   "properties": {
+    "yer_id": "hemedan",
+    "ad": "Hemedân",
+    "bugunku_karsilik": "Hemedân",
+    "eyalet": "Hemedân",
+    "durum": "devam",
+    "makale_sayfa": "241-242",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     32,
+     42,
+     81,
+     91,
+     106,
+     108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.36889,
+     34.18991
+    ]
+   },
+   "properties": {
+    "yer_id": "nihavend",
+    "ad": "Nihâvend",
+    "bugunku_karsilik": "Nihâvend",
+    "eyalet": "Hemedân",
+    "durum": "devam",
+    "makale_sayfa": "242-243",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     12,
+     18,
+     24,
+     32,
+     44,
+     62,
+     75,
+     81,
+     90,
+     96,
+     99,
+     114,
+     118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.70356,
+     35.56281
+    ]
+   },
+   "properties": {
+    "yer_id": "desteba",
+    "ad": "Destebâ",
+    "bugunku_karsilik": "Hemedân, Kazvin ve Rey arasındaki bölge",
+    "eyalet": "Kazvin / Hemedân",
+    "durum": "bolge",
+    "makale_sayfa": "243-244",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     67,
+     86,
+     106,
+     107,
+     108
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.66921,
+     31.32645
+    ]
+   },
+   "properties": {
+    "yer_id": "ahvaz",
+    "ad": "Ahvâz",
+    "bugunku_karsilik": "Ahvâz",
+    "eyalet": "Hûzistân",
+    "durum": "devam",
+    "makale_sayfa": "244-245",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37,
+     68,
+     77,
+     90,
+     113
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.85342,
+     32.05082
+    ]
+   },
+   "properties": {
+    "yer_id": "tuster",
+    "ad": "Tüster",
+    "bugunku_karsilik": "Şüşter",
+    "eyalet": "Hûzistân",
+    "durum": "degisti",
+    "makale_sayfa": "245-246",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     11,
+     23,
+     27,
+     28,
+     29,
+     37,
+     43,
+     64,
+     79,
+     82,
+     83,
+     90,
+     102,
+     112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.51248,
+     32.29118
+    ]
+   },
+   "properties": {
+    "yer_id": "cundisapur",
+    "ad": "Cündişâpûr",
+    "bugunku_karsilik": "Dezfûl'ün 12 km güneyindeki kalıntılar",
+    "eyalet": "Hûzistân",
+    "durum": "harabe",
+    "makale_sayfa": "246",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     30,
+     122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.25546,
+     32.19152
+    ]
+   },
+   "properties": {
+    "yer_id": "sus",
+    "ad": "Sûs",
+    "bugunku_karsilik": "Şûş",
+    "eyalet": "Hûzistân",
+    "durum": "devam",
+    "makale_sayfa": "246",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     30,
+     37,
+     53,
+     90
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.34512,
+     30.68557
+    ]
+   },
+   "properties": {
+    "yer_id": "errecan",
+    "ad": "Errecân",
+    "bugunku_karsilik": "Behbahân'ın 10 km kuzeydoğusundaki kalıntılar",
+    "eyalet": "Hûzistân",
+    "durum": "harabe",
+    "makale_sayfa": "246-247",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37,
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6036,
+     31.28
+    ]
+   },
+   "properties": {
+    "yer_id": "ramhurmuz",
+    "ad": "Râmhürmüz",
+    "bugunku_karsilik": "Râmhürmüz",
+    "eyalet": "Hûzistân",
+    "durum": "devam",
+    "makale_sayfa": "242",
+    "konum_kaynagi": "bu_calisma",
+    "sahabiler": [
+     90
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.38925,
+     33.14349
+    ]
+   },
+   "properties": {
+    "yer_id": "mihrican",
+    "ad": "Mihricânkazef",
+    "bugunku_karsilik": "Dereşehr, Abdanan ve Dehlorân çevresi",
+    "eyalet": "Îlâm",
+    "durum": "harabe",
+    "makale_sayfa": "247",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     99
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.71807,
+     33.57341
+    ]
+   },
+   "properties": {
+    "yer_id": "masebezan",
+    "ad": "Mâsebezân",
+    "bugunku_karsilik": "Sîrvân kalıntıları (Serâb-ı Kelân köyü)",
+    "eyalet": "Îlâm",
+    "durum": "harabe",
+    "makale_sayfa": "247-248",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     33,
+     37,
+     61,
+     62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.66997,
+     32.6543
+    ]
+   },
+   "properties": {
+    "yer_id": "isfahan",
+    "ad": "İsfahan",
+    "bugunku_karsilik": "İsfahan",
+    "eyalet": "İsfahan",
+    "durum": "devam",
+    "makale_sayfa": "248-250",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     4,
+     5,
+     7,
+     14,
+     15,
+     19,
+     20,
+     37,
+     51,
+     52,
+     60,
+     65,
+     80,
+     85,
+     89,
+     90,
+     93,
+     99,
+     103,
+     116,
+     119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.42985,
+     33.98933
+    ]
+   },
+   "properties": {
+    "yer_id": "kasan",
+    "ad": "Kâşân",
+    "bugunku_karsilik": "Kâşân",
+    "eyalet": "İsfahan",
+    "durum": "devam",
+    "makale_sayfa": "250",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.00241,
+     36.28732
+    ]
+   },
+   "properties": {
+    "yer_id": "kazvin",
+    "ad": "Kazvîn",
+    "bugunku_karsilik": "Kazvin",
+    "eyalet": "Kazvin",
+    "durum": "devam",
+    "makale_sayfa": "250",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28,
+     100,
+     114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.09105,
+     30.30055
+    ]
+   },
+   "properties": {
+    "yer_id": "kirman",
+    "ad": "Kirmân",
+    "bugunku_karsilik": "Kirmân",
+    "eyalet": "Kirmân",
+    "durum": "devam",
+    "makale_sayfa": "250-251",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     7,
+     19,
+     72,
+     85,
+     94,
+     102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.68424,
+     29.43942
+    ]
+   },
+   "properties": {
+    "yer_id": "sircan",
+    "ad": "Sîrcân",
+    "bugunku_karsilik": "Sîrcân",
+    "eyalet": "Kirmân",
+    "durum": "devam",
+    "makale_sayfa": "251",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.63918,
+     29.37106
+    ]
+   },
+   "properties": {
+    "yer_id": "tabeseyn",
+    "ad": "Tâbeseyn",
+    "bugunku_karsilik": "Tabes (Cuhâh) ve Girîn köyü",
+    "eyalet": "Yezd / Kirmân",
+    "durum": "harabe",
+    "makale_sayfa": "251-252",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     7
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.13224,
+     34.38733
+    ]
+   },
+   "properties": {
+    "yer_id": "kirmansah",
+    "ad": "Kirmânşâh",
+    "bugunku_karsilik": "Kirmânşâh",
+    "eyalet": "Kirmânşâh",
+    "durum": "devam",
+    "makale_sayfa": "252",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.43487,
+     34.58221
+    ]
+   },
+   "properties": {
+    "yer_id": "dinever",
+    "ad": "Dînever",
+    "bugunku_karsilik": "Sehne'ye bağlı Dînever",
+    "eyalet": "Kirmânşâh",
+    "durum": "devam",
+    "makale_sayfa": "252",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37,
+     62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.85579,
+     34.46501
+    ]
+   },
+   "properties": {
+    "yer_id": "hulvan",
+    "ad": "Hulvân",
+    "bugunku_karsilik": "Serpûl-i Zehâb",
+    "eyalet": "Kirmânşâh",
+    "durum": "degisti",
+    "makale_sayfa": "252-253",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     32,
+     42,
+     120
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.87532,
+     34.65881
+    ]
+   },
+   "properties": {
+    "yer_id": "kum",
+    "ad": "Kum",
+    "bugunku_karsilik": "Kum",
+    "eyalet": "Kum",
+    "durum": "devam",
+    "makale_sayfa": "253",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.33114,
+     36.16674
+    ]
+   },
+   "properties": {
+    "yer_id": "kumis",
+    "ad": "Kûmis",
+    "bugunku_karsilik": "Dâmegân",
+    "eyalet": "Simnân",
+    "durum": "degisti",
+    "makale_sayfa": "253-254",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     5,
+     28,
+     58,
+     107,
+     111,
+     120
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.61647,
+     25.48641
+    ]
+   },
+   "properties": {
+    "yer_id": "mukran",
+    "ad": "Mukrân",
+    "bugunku_karsilik": "Çâbahâr, Konârek, Daştiârî, Nîkşehr (İran) ve Pakistan'daki Mekrân",
+    "eyalet": "Sîstan ve Belûcistan",
+    "durum": "devam",
+    "makale_sayfa": "254-255",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     4,
+     49,
+     59,
+     109,
+     110
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.789,
+     36.19836
+    ]
+   },
+   "properties": {
+    "yer_id": "nisabur",
+    "ad": "Nîşâbur",
+    "bugunku_karsilik": "Nîşâbur",
+    "eyalet": "Razavî Horasan",
+    "durum": "devam",
+    "makale_sayfa": "255-256",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     1,
+     2,
+     5,
+     9,
+     10,
+     16,
+     17,
+     19,
+     22,
+     26,
+     31,
+     34,
+     35,
+     38,
+     39,
+     40,
+     41,
+     45,
+     46,
+     48,
+     56,
+     69,
+     73,
+     74,
+     78,
+     84,
+     87,
+     92,
+     95,
+     101
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.67934,
+     36.21344
+    ]
+   },
+   "properties": {
+    "yer_id": "beyhak",
+    "ad": "Beyhak",
+    "bugunku_karsilik": "Sebzevar",
+    "eyalet": "Razavî Horasan",
+    "durum": "degisti",
+    "makale_sayfa": "256",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     38
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4457,
+     35.60078
+    ]
+   },
+   "properties": {
+    "yer_id": "rey",
+    "ad": "Rey",
+    "bugunku_karsilik": "Tahran'ın Rey semti",
+    "eyalet": "Tahran",
+    "durum": "degisti",
+    "makale_sayfa": "256-257",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28,
+     62,
+     70,
+     71,
+     76,
+     91,
+     98,
+     117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.82979,
+     28.9012
+    ]
+   },
+   "properties": {
+    "yer_id": "risehr",
+    "ad": "Rîşehr",
+    "bugunku_karsilik": "Bûşehr kıyısındaki kalıntılar",
+    "eyalet": "Bûşehr",
+    "durum": "degisti",
+    "makale_sayfa": "257-258",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     105
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.18744,
+     29.31202
+    ]
+   },
+   "properties": {
+    "yer_id": "tevvec",
+    "ad": "Tevvec",
+    "bugunku_karsilik": "Borazcan'ın kuzeyinde Deh Kaid çevresi (tahmin)",
+    "eyalet": "Bûşehr",
+    "durum": "harabe",
+    "makale_sayfa": "258-259",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     47,
+     50,
+     85,
+     92
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.34841,
+     36.47639
+    ]
+   },
+   "properties": {
+    "yer_id": "taberistan",
+    "ad": "Taberistân",
+    "bugunku_karsilik": "Mâzenderân eyaleti (merkezi Âmul)",
+    "eyalet": "Mâzenderân",
+    "durum": "degisti",
+    "makale_sayfa": "259",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     3,
+     6,
+     12,
+     15,
+     62,
+     65,
+     66,
+     100
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.49789,
+     36.68332
+    ]
+   },
+   "properties": {
+    "yer_id": "zencan",
+    "ad": "Zencân",
+    "bugunku_karsilik": "Zencân",
+    "eyalet": "Zencân",
+    "durum": "devam",
+    "makale_sayfa": "259",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.22898,
+     36.14655
+    ]
+   },
+   "properties": {
+    "yer_id": "ebher",
+    "ad": "Ebher",
+    "bugunku_karsilik": "Ebher kalesi kalıntıları",
+    "eyalet": "Zencân",
+    "durum": "devam",
+    "makale_sayfa": "259-260",
+    "konum_kaynagi": "yazar",
+    "sahabiler": [
+     28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.85134,
+     32.04772
+    ]
+   },
+   "properties": {
+    "ad": "Berâ b. Mâlik Türbesi",
+    "tur": "turbe",
+    "sahabi_no": 29,
+    "konum_kaynagi": "yazar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.64195,
+     36.20947
+    ]
+   },
+   "properties": {
+    "ad": "Ebû Rifâa Temîm b. Esîd el-Adevî Türbesi",
+    "tur": "turbe",
+    "sahabi_no": 38,
+    "konum_kaynagi": "yazar"
+   }
+  }
+ ]
+}
