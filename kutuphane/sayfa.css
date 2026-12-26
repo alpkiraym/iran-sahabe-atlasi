@@ -1,0 +1,18 @@
+/* yer/ ve sahabi/ sayfalarının ortak biçimi. ÖRNEKTİR filigranı: .wm */
+body{margin:0;background:#f4f2ec;color:#1d2326;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:#14352f;padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
+header a{color:#fff;text-decoration:none;font-weight:700;display:flex;gap:10px;align-items:center}
+header img{border-radius:8px}
+.r{background:#b5562b;color:#fff;text-align:center;font-size:13px;font-weight:600;padding:4px 10px}
+main{max-width:760px;margin:auto;padding:16px}
+h1{margin:.3em 0 .1em;font-size:28px;line-height:1.2}
+.a{color:#5d666b}
+a{color:#0d6b5b}
+article{background:#fff;border:1px solid #dcd8cd;border-radius:10px;padding:12px 14px;margin:10px 0}
+article h2{font-size:17px;margin:0}
+article p{margin:5px 0}
+ol{font-size:13.5px;color:#3d4549;padding-left:36px;margin:6px 0}
+.d{display:inline-block;background:#0d6b5b;color:#fff;text-decoration:none;border-radius:9px;padding:10px 16px;margin:8px 0;font-weight:600}
+li{margin:4px 0}
+footer{font-size:13px;color:#5d666b;border-top:1px solid #dcd8cd;margin-top:20px;padding-top:10px}
+.wm{position:fixed;inset:0;pointer-events:none;z-index:2000;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='240'%3E%3Ctext x='50%25' y='50%25' text-anchor='middle' dominant-baseline='middle' transform='rotate(-28 180 120)' font-family='Arial,sans-serif' font-size='40' font-weight='700' fill='%23000' fill-opacity='.09' letter-spacing='4'%3EÖRNEKTİR%3C/text%3E%3C/svg%3E");background-repeat:repeat}
