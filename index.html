@@ -11,7 +11,7 @@
 <meta property="og:title" content="İran Coğrafyası Dijital Sahâbe Atlası (örnek)">
 <meta property="og:description" content="122 sahâbî, 44 yer, 216 bağlantı: etkileşimli harita ve açık veri seti. Her bilgi makaledeki sayfası ve klasik kaynağıyla. Alpkıray, Akademik Siyer Dergisi 14 (2026).">
 <meta property="og:url" content="https://alpkiraym.github.io/iran-sahabe-atlasi/">
-<meta property="og:image" content="https://alpkiraym.github.io/iran-sahabe-atlasi/og.png?v=2">
+<meta property="og:image" content="https://alpkiraym.github.io/iran-sahabe-atlasi/og.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="İran haritası üzerinde sahâbîlerin bulunduğu 44 yer; büyük daireler Nîşâbur, İsfahan ve Cürcân">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="İran Coğrafyası Dijital Sahâbe Atlası (örnek)">
 <meta name="twitter:description" content="122 sahâbî, 44 yer, 216 bağlantı: etkileşimli harita ve açık veri seti.">
-<meta name="twitter:image" content="https://alpkiraym.github.io/iran-sahabe-atlasi/og.png?v=2">
+<meta name="twitter:image" content="https://alpkiraym.github.io/iran-sahabe-atlasi/og.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
@@ -160,6 +160,13 @@ body[data-v=panel] .mob{display:inline-block;margin:0 0 8px}
 .alt svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .alt button[aria-current=page]{color:var(--sel)}
 }
+.kart .ad{list-style:none;padding:0;counter-reset:a}.kart .ad li{counter-increment:a;display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:10px 0;margin:0}
+.kart .ad li::before{content:counter(a);flex:none;width:26px;height:26px;border-radius:50%;background:var(--band);color:#fff;font-weight:700;font-size:13px;display:grid;place-items:center}
+.kart .ad span{flex:1}.kart .ad i{flex:none;font-style:normal;font-weight:700;font-size:13px;min-width:40px;height:36px;padding:0 9px;border:1px solid var(--line);border-radius:9px;background:var(--soft);display:grid;place-items:center;color:#0a6bd6}
+.kart .ip{font-size:13px;color:var(--mut)}.kart .ds .tek{flex:1 1 100%}.kart .ds{flex-wrap:wrap}.kart .ds .pri{font-size:16px;padding:13px}.kart button:disabled{opacity:.6}
+@media(max-width:999px){.kart{margin:auto auto 0;width:100%;max-width:520px;border-radius:20px 20px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom));max-height:92dvh;overflow:auto}.kart[open]{animation:cik .25s ease-out}}
+@keyframes cik{from{transform:translateY(60px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.kart[open]{animation:none}}
 </style>
 </head>
 <body>
@@ -466,7 +473,7 @@ function setV(v){V=v;document.body.dataset.v=v;const k=v==='panel'?T0:'har';docu
 function kaydet(ilk){
  const h=sel?(sel.t==='y'?'#yer='+sel.id:'#s='+sel.id):'',st={v:V,t:T0,s:sel},o=history.state;
  if(o&&JSON.stringify(o)===JSON.stringify(st))return;
- history[ilk?'replaceState':'pushState'](st,'',location.pathname+h);
+ history[ilk?'replaceState':'pushState'](st,'',location.pathname+(ilk?location.search:'')+h);
 }
 function uc(s){
  const pts=(s.t==='y'?[Y[s.id].ll]:B.filter(b=>b.no===s.id).map(b=>Y[b.y].ll)).filter(Boolean);if(!pts.length)return;
@@ -512,29 +519,51 @@ window.addEventListener('hashchange',()=>{if(!history.state)fromHash(location.ha
 i18n();about();render();setV('harita');
 const ac=new URLSearchParams(location.search).get('ac');
 if(['yer','sah','tab','hak'].includes(ac)){T0=ac;tab(ac);setV('panel')}
-kaydet(true);
-if(location.hash)fromHash(location.hash);else map.fitBounds(Object.values(Y).filter(y=>y.ll).map(y=>y.ll),{padding:[20,20]});
+const h0=location.hash;kaydet(true);
+if(h0)fromHash(h0);else map.fitBounds(Object.values(Y).filter(y=>y.ll).map(y=>y.ll),{padding:[20,20]});
 })();
 // ---------- uygulama olarak kurma ve internetsiz çalışma
+// İlk gelişte telefonda kendiliğinden açılır. Denemek için: ?kur=ios | android | ici-ios | ici-android
 (()=>{
- const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1),and=/Android/.test(ua);
- const ici=/FBAN|FBAV|Instagram|; wv\)|Line\/|WhatsApp/i.test(ua);
- const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
- const kb=document.getElementById('kur'),k=document.getElementById('kart');let dp=null;
- const en=()=>document.documentElement.lang==='en';
- const goster=v=>{kb.hidden=!v||app};goster(ios||and);
- function yaz(){
-  const E=en();let ic;
-  if(dp)ic=`<p>${E?'It opens full screen from its own icon and the data also work without internet.':'Kendi simgesiyle tam ekran açılır; veriler internet yokken de çalışır.'}</p>`;
-  else if(ici)ic=`<p>${E?'This page is open inside another app. Open it in your browser first, then tap Install again.':'Bu sayfa başka bir uygulamanın içinde açıldı. Önce menüden <b>Tarayıcıda aç</b> deyin, sonra yeniden <b>Yükle</b> düğmesine dokunun.'}</p>`;
-  else if(ios)ic=E?'<ol><li>Tap the <b>Share</b> button (square with an arrow).</li><li>Choose <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>.</li></ol>':'<ol><li><b>Paylaş</b> düğmesine dokunun (içinden ok çıkan kare).</li><li><b>Ana Ekrana Ekle</b> seçeneğini seçin.</li><li><b>Ekle</b> deyin.</li></ol>';
-  else ic=E?'<ol><li>Open the browser menu <b>⋮</b>.</li><li>Choose <b>Add to Home screen</b> or <b>Install app</b>.</li></ol>':'<ol><li>Tarayıcının <b>⋮</b> menüsünü açın.</li><li><b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b> seçeneğini seçin.</li></ol>';
-  k.innerHTML=`<div class="ust"><img src="icon-192.png" alt=""><h2>${E?'Add the atlas to your home screen':'Atlası ana ekrana ekleyin'}</h2></div>${ic}<div class="ds"><button data-x>${E?'Close':'Kapat'}</button>${dp?`<button class="pri" data-ok>${E?'Install':'Yükle'}</button>`:''}</div>`;
+ const ua=navigator.userAgent,dn=new URLSearchParams(location.search).get('kur')||'';
+ let ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),and=/Android/.test(ua),ici=/FBAN|FBAV|Instagram|WhatsApp|Line\/|Twitter|TikTok|Snapchat|; wv\)/.test(ua);
+ let app=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ if(dn){ios=dn.includes('ios');and=dn.includes('android');ici=dn.startsWith('ici');app=false}
+ const crios=/CriOS/.test(ua),kb=document.getElementById('kur'),k=document.getElementById('kart'),AN='isa_kur',GUN=864e5,ADR=location.origin+location.pathname;
+ const oku=()=>{try{return JSON.parse(localStorage.getItem(AN)||'null')}catch(e){return null}},yaz=v=>{try{localStorage.setItem(AN,JSON.stringify(v))}catch(e){}};
+ const PAY='<svg width="18" height="20" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V2M7 7l5-5 5 5M5 11H4v13h16V11h-1"/></svg>',ART='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d2326" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>';
+ let dp=null,bekle=null,elle=false;
+ const adim=l=>`<ol class="ad">${l.map(([x,i])=>`<li><span>${x}</span><i aria-hidden="true">${i}</i></li>`).join('')}</ol>`;
+ function ciz(){
+  const E=document.documentElement.lang==='en',L=(t,e)=>E?e:t;let ic='',d='';
+  const ilk=`<p>${L('Kendi simgesiyle, uygulama gibi tam ekran açılır. İnternet yokken de veriler görünür.','It opens full screen like an app, from its own icon. The data also work offline.')}</p>`;
+  const son=`<button data-x>${L('Şimdi değil','Not now')}</button>`,ekl=`<button data-bitti>${L('Ekledim','Done')}</button>`;
+  if(ici&&and){ic=`<p>${L('Bu sayfa başka bir uygulamanın içinde açıldı. Yüklemek için önce Chrome’da açın.','This page opened inside another app. Open it in Chrome to install.')}</p>`;
+   d=`<a class="tek" href="intent://${ADR.replace(/^https?:\/\//,'')}#Intent;scheme=https;package=com.android.chrome;end"><button class="pri" style="width:100%">${L('Chrome’da aç','Open in Chrome')}</button></a><button data-kopya>${L('Bağlantıyı kopyala','Copy link')}</button>${son}`}
+  else if(ici){ic=`<p>${L('Bu sayfa başka bir uygulamanın içinde açıldı. Bağlantıyı kopyalayıp <b>Safari</b>’ye yapıştırın; ekleme adımları orada çıkar.','This page opened inside another app. Copy the link and paste it into <b>Safari</b>; the steps will appear there.')}</p>`;
+   d=`<button class="pri tek" data-kopya>${L('Bağlantıyı kopyala','Copy link')}</button>${son}`}
+  else if(ios){ic=ilk+adim([[crios?L('Adres çubuğundaki <b>Paylaş</b> düğmesine dokunun.','Tap <b>Share</b> in the address bar.'):L('Safari’de <b>Paylaş</b> düğmesine dokunun.','Tap <b>Share</b> in Safari.'),PAY],[L('Listeyi kaydırıp <b>Ana Ekrana Ekle</b>’yi seçin.','Scroll and choose <b>Add to Home Screen</b>.'),ART],[L('Sağ üstteki <b>Ekle</b>’ye dokunun.','Tap <b>Add</b> at the top right.'),L('Ekle','Add')]])+(crios?'':`<p class="ip">${L('Paylaş düğmesini göremiyorsanız önce ••• düğmesine dokunun.','If you do not see Share, tap ••• first.')}</p>`);
+   d=ekl+son}
+  else if(elle){ic=adim([[L('Tarayıcının sağ üstteki menüsüne dokunun.','Open the browser menu at the top right.'),'⋮'],[L('<b>Ana ekrana ekle</b> ya da <b>Uygulamayı yükle</b>’yi seçin.','Choose <b>Add to Home screen</b> or <b>Install app</b>.'),ART],[L('<b>Yükle</b>’ye dokunun.','Tap <b>Install</b>.'),L('Yükle','Install')]]);d=ekl+son}
+  else{ic=ilk;d=`<button class="pri tek" data-ok ${bekle?'disabled':''}>${bekle?L('Hazırlanıyor…','Preparing…'):L('Yükle','Install')}</button>${son}`}
+  k.innerHTML=`<div class="ust"><img src="icon-192.png" alt=""><h2>${L('Atlası ana ekranınıza ekleyin','Add the atlas to your home screen')}</h2></div>${ic}<div class="ds">${d}</div>`;
  }
- kb.onclick=()=>{yaz();k.showModal()};
- k.addEventListener('click',async e=>{if(e.target===k||e.target.closest('[data-x]'))k.close();else if(e.target.closest('[data-ok]')&&dp){const d=dp;dp=null;k.close();d.prompt();const r=await d.userChoice;if(r.outcome==='accepted')kb.hidden=true}});
- addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;goster(true)});
- addEventListener('appinstalled',()=>{kb.hidden=true;if(k.open)k.close()});
+ const ac=()=>{elle=false;ciz();if(!k.open)k.showModal()};
+ function ertele(){if(!app){const o=oku()||{};yaz({...o,t:Date.now(),n:(o.n||0)+1})}k.close()}
+ function bitti(){yaz({done:1,t:Date.now()});if(k.open)k.close()}
+ async function sor(){const d=dp;dp=null;d.prompt();const r=await d.userChoice;if(r.outcome==='accepted'){kb.hidden=true;bitti()}else ertele()}
+ kb.hidden=app||!(ios||and);kb.onclick=ac;
+ k.addEventListener('cancel',e=>{e.preventDefault();ertele()});
+ k.addEventListener('click',e=>{const x=e.target;
+  if(x===k||x.closest('[data-x]'))ertele();else if(x.closest('[data-bitti]'))bitti();
+  else if(x.closest('[data-kopya]')){const b=x.closest('button');(navigator.clipboard?.writeText(ADR)||Promise.reject()).then(()=>{b.textContent=t2()},()=>prompt('URL',ADR))}
+  else if(x.closest('[data-ok]')){if(dp){sor();return}bekle=setTimeout(()=>{bekle=null;elle=true;ciz()},4000);ciz()}
+ });
+ const t2=()=>document.documentElement.lang==='en'?'Copied ✓':'Kopyalandı ✓';
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;if(!app)kb.hidden=false;elle=false;if(bekle){clearTimeout(bekle);bekle=null}if(k.open)ciz()});
+ addEventListener('appinstalled',()=>{kb.hidden=true;bitti()});
+ const o=oku();
+ if(!app&&(ios||and||ici)&&(dn||!o||(!o.done&&o.n<2&&Date.now()-o.t>30*GUN)))setTimeout(ac,dn?0:900);
  if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 })();
 </script>

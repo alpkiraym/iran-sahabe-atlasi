@@ -1,10 +1,10 @@
 /* Sahâbe Atlası · internetsiz çalışma.
    Sayfalar önce internetten, olmazsa kayıttan gelir. Diğer dosyalar kayıttan gelir, arkada yenilenir.
    Uydu ve harita görüntüleri kaydedilmez; internet yokken ülke sınırları görünür. */
-const AD = 'isa-v1';
+const AD = 'isa-v2';
 const KOK = new URL('./', self.location).pathname;
 const ILK = ['./', 'kutuphane/leaflet.css', 'kutuphane/leaflet.js', 'kutuphane/leaflet-gesture-handling.min.css',
-  'kutuphane/leaflet-gesture-handling.min.js', 'kutuphane/sinir.js', 'site.webmanifest', 'icon-192.png', 'favicon-32.png'];
+  'kutuphane/leaflet-gesture-handling.min.js', 'kutuphane/sinir.js', 'kutuphane/sayfa.css', 'site.webmanifest', 'icon-192.png', 'favicon-32.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(AD).then(c => c.addAll(ILK.map(u => new Request(u, {cache: 'no-cache'}))))); });
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(L => Promise.all(L.filter(x => x.startsWith('isa-') && x !== AD).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 async function indir(k) {
