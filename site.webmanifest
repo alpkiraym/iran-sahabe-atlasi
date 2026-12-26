@@ -6,8 +6,8 @@
   "start_url": "/iran-sahabe-atlasi/",
   "scope": "/iran-sahabe-atlasi/",
   "display": "standalone",
-  "background_color": "#14352f",
-  "theme_color": "#14352f",
+  "background_color": "#1d2a6b",
+  "theme_color": "#1d2a6b",
   "lang": "tr",
   "categories": ["education", "reference"],
   "icons": [
@@ -16,6 +16,7 @@
     {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ],
   "shortcuts": [
+    {"name": "Yarışma ve turlar", "url": "/iran-sahabe-atlasi/?ac=ogr"},
     {"name": "Yerler", "url": "/iran-sahabe-atlasi/?ac=yer"},
     {"name": "Sahâbîler", "url": "/iran-sahabe-atlasi/?ac=sah"}
   ]

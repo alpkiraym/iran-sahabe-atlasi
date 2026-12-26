@@ -109,3 +109,11 @@ Site ana ekrana eklenebilir (`site.webmanifest`, `sw.js`). iPhone'da Paylaş ›
 `yer/` ve `sahabi/` sayfaları ile `sitemap.xml`, `python3 araclar/sayfalar_uret.py` ile üretilir. Veri değişince yeniden çalıştırın.
 
 `kutuphane/`: Leaflet 1.9.4 (BSD-2), leaflet-gesture-handling 1.2.2 (MIT), ülke sınırları Natural Earth (kamu malı).
+
+## Uygulama bölümleri
+
+- **Bugün:** günün sahâbîsi ve paylaşım görseli. **Öğren:** yarışma, harita turları, ders paketi (`ders/`). **Daha:** gece modu, dil (TR/EN/AR), tablo, veri.
+- Kod: `kutuphane/ogren.js` (bölümler), `atlas.css` (biçim ve gece modu), `ar.js` (Arapça; henüz gözden geçirilmedi).
+- Sorular, turlar ve ders paketi yalnızca bu depodaki veriden çıkar. Tâbeseyn, konumu kesinleşmediği için sorularda kullanılmaz.
+- Bir tura doğrudan bağlantı: `#tur=1` … `#tur=5`.
+- `kutuphane/` içindeki bir dosya değişince `index.html` ve `sw.js` içindeki `?v=` sayısını ve `sw.js` içindeki `AD` adını artırın.
