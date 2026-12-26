@@ -1,0 +1,2763 @@
+{
+ "type": "FeatureCollection",
+ "@context": "https://raw.githubusercontent.com/LinkedPasts/linked-places/master/linkedplaces-context-v1.1.jsonld",
+ "features": [
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=cilan",
+   "type": "Feature",
+   "properties": {
+    "title": "Cîlân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Cîlân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 235",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.59167,
+     37.27319
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Gîlân eyaleti (merkezi Reşt). Eyalet: Gîlân. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0653"
+      },
+      "end": {
+       "in": "0653"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 32/653"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=deylem",
+   "type": "Feature",
+   "properties": {
+    "title": "Deylem",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Deylem",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 235-236",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.90557,
+     36.88912
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Gîlân'ın dağlık kesimi. Eyalet: Gîlân. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0646"
+      },
+      "end": {
+       "in": "0646"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 25/646"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=taylesan",
+   "type": "Feature",
+   "properties": {
+    "title": "Taylesân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Taylesân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 236-237",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9027,
+     37.79302
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Tâleş (Heştper / Tevaliş). Eyalet: Gîlân. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0656"
+      },
+      "end": {
+       "in": "0656"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 35/656"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=curcan",
+   "type": "Feature",
+   "properties": {
+    "title": "Cürcân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Cürcân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 237",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.11509,
+     37.26837
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Gonbad-e Qâbus'un 3 km batısındaki kalıntılar. Eyalet: Gülistan. Bağlantılı sahâbî sayısı: 15. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0643"
+      },
+      "end": {
+       "in": "0643"
+      }
+     },
+     {
+      "start": {
+       "in": "0651"
+      },
+      "end": {
+       "in": "0651"
+      }
+     },
+     {
+      "start": {
+       "in": "0653"
+      },
+      "end": {
+       "in": "0653"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 22/643, 30/651, 32/653"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=erdebil",
+   "type": "Feature",
+   "properties": {
+    "title": "Erdebîl",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Erdebîl",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 237-238",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.28394,
+     38.24048
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Erdebîl. Eyalet: Erdebîl. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0643"
+      },
+      "end": {
+       "in": "0643"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 22/643"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=faris",
+   "type": "Feature",
+   "properties": {
+    "title": "Fâris",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Fâris",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 238",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": null,
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Fars eyaleti. Eyalet: Fars. Bağlantılı sahâbî sayısı: 3. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=siraz",
+   "type": "Feature",
+   "properties": {
+    "title": "Şîrâz",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Şîrâz",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 238",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.55045,
+     29.61411
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Şîrâz. Eyalet: Fars. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=sabur",
+   "type": "Feature",
+   "properties": {
+    "title": "Sâbûr",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Sâbûr",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 238-239",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.57431,
+     29.78004
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Bîşâpûr kalıntıları (Kâzerûn'un 20 km kuzeyi). Eyalet: Fars. Bağlantılı sahâbî sayısı: 3. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0638"
+      },
+      "end": {
+       "in": "0638"
+      }
+     },
+     {
+      "start": {
+       "in": "0647"
+      },
+      "end": {
+       "in": "0647"
+      }
+     },
+     {
+      "start": {
+       "in": "0650"
+      },
+      "end": {
+       "in": "0650"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 17/638, 26/647, 29/650"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kazerun",
+   "type": "Feature",
+   "properties": {
+    "title": "Kâzerûn",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kâzerûn",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 239",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.64696,
+     29.61856
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kâzerûn. Eyalet: Fars. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0647"
+      },
+      "end": {
+       "in": "0647"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 26/647"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=nubendecan",
+   "type": "Feature",
+   "properties": {
+    "title": "Nûbendecân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Nûbendecân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 239",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.53926,
+     30.11326
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Nûrâbâd (Memasenî). Eyalet: Fars. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0647"
+      },
+      "end": {
+       "in": "0647"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 26/647"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=istahr",
+   "type": "Feature",
+   "properties": {
+    "title": "İstahr",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "İstahr",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 240-241",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.90707,
+     29.98079
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Şîrâz'ın 60 km kuzeydoğusundaki kalıntılar. Eyalet: Fars. Bağlantılı sahâbî sayısı: 8. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0644"
+      },
+      "end": {
+       "in": "0644"
+      }
+     },
+     {
+      "start": {
+       "in": "0650"
+      },
+      "end": {
+       "in": "0650"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 23/644, 29/650"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=erdesir",
+   "type": "Feature",
+   "properties": {
+    "title": "Erdeşîr-Hurre",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Erdeşîr-Hurre",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 241",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.53305,
+     28.85293
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Fîrûzâbâd'ın 2 km kuzeybatısındaki kalıntılar (Cûr/Gûr). Eyalet: Fars. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=hemedan",
+   "type": "Feature",
+   "properties": {
+    "title": "Hemedân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Hemedân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 241-242",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.51989,
+     34.80617
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Hemedân. Eyalet: Hemedân. Bağlantılı sahâbî sayısı: 6. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0642"
+      },
+      "end": {
+       "in": "0642"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 21/642"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=nihavend",
+   "type": "Feature",
+   "properties": {
+    "title": "Nihâvend",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Nihâvend",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 242-243",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.36889,
+     34.18991
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Nihâvend. Eyalet: Hemedân. Bağlantılı sahâbî sayısı: 14. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0641"
+      },
+      "end": {
+       "in": "0641"
+      }
+     },
+     {
+      "start": {
+       "in": "0642"
+      },
+      "end": {
+       "in": "0642"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 21/641, 21/642"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=desteba",
+   "type": "Feature",
+   "properties": {
+    "title": "Destebâ",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Destebâ",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 243-244",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.70356,
+     35.56281
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Hemedân, Kazvin ve Rey arasındaki bölge. Eyalet: Kazvin / Hemedân. Bağlantılı sahâbî sayısı: 5. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=huzistan",
+   "type": "Feature",
+   "properties": {
+    "title": "Hûzistân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Hûzistân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 244",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": null,
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Hûzistân eyaleti. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=ahvaz",
+   "type": "Feature",
+   "properties": {
+    "title": "Ahvâz",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Ahvâz",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 244-245",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.66921,
+     31.32645
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Ahvâz. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 5. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0638"
+      },
+      "end": {
+       "in": "0638"
+      }
+     },
+     {
+      "start": {
+       "in": "0684"
+      },
+      "end": {
+       "in": "0684"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 17/638, 64/684"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=tuster",
+   "type": "Feature",
+   "properties": {
+    "title": "Tüster",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Tüster",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 245-246",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.85342,
+     32.05082
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Şüşter. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 14. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0638"
+      },
+      "end": {
+       "in": "0638"
+      }
+     },
+     {
+      "start": {
+       "in": "0641"
+      },
+      "end": {
+       "in": "0641"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 17/638, 20/641"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=cundisapur",
+   "type": "Feature",
+   "properties": {
+    "title": "Cündişâpûr",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Cündişâpûr",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 246",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.51248,
+     32.29118
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Dezfûl'ün 12 km güneyindeki kalıntılar. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 3. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0639"
+      },
+      "end": {
+       "in": "0639"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 18/639"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=sus",
+   "type": "Feature",
+   "properties": {
+    "title": "Sûs",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Sûs",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 246",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.25546,
+     32.19152
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Şûş. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=errecan",
+   "type": "Feature",
+   "properties": {
+    "title": "Errecân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Errecân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 246-247",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.34512,
+     30.68557
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Behbahân'ın 10 km kuzeydoğusundaki kalıntılar. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0644"
+      },
+      "end": {
+       "in": "0644"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 23/644"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=ramhurmuz",
+   "type": "Feature",
+   "properties": {
+    "title": "Râmhürmüz",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Râmhürmüz",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 242",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6036,
+     31.28
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Râmhürmüz. Eyalet: Hûzistân. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=mihrican",
+   "type": "Feature",
+   "properties": {
+    "title": "Mihricânkazef",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Mihricânkazef",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 247",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.38925,
+     33.14349
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Dereşehr, Abdanan ve Dehlorân çevresi. Eyalet: Îlâm. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=masebezan",
+   "type": "Feature",
+   "properties": {
+    "title": "Mâsebezân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Mâsebezân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 247-248",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.71807,
+     33.57341
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Sîrvân kalıntıları (Serâb-ı Kelân köyü). Eyalet: Îlâm. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0637"
+      },
+      "end": {
+       "in": "0637"
+      }
+     },
+     {
+      "start": {
+       "in": "0642"
+      },
+      "end": {
+       "in": "0642"
+      }
+     },
+     {
+      "start": {
+       "in": "0656"
+      },
+      "end": {
+       "in": "0656"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 16/637, 21/642, 35/656"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=isfahan",
+   "type": "Feature",
+   "properties": {
+    "title": "İsfahan",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "İsfahan",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 248-250",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.66997,
+     32.6543
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: İsfahan. Eyalet: İsfahan. Bağlantılı sahâbî sayısı: 21. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0644"
+      },
+      "end": {
+       "in": "0644"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 23/644"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kasan",
+   "type": "Feature",
+   "properties": {
+    "title": "Kâşân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kâşân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 250",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.42985,
+     33.98933
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kâşân. Eyalet: İsfahan. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kazvin",
+   "type": "Feature",
+   "properties": {
+    "title": "Kazvîn",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kazvîn",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 250",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.00241,
+     36.28732
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kazvin. Eyalet: Kazvin. Bağlantılı sahâbî sayısı: 3. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kirman",
+   "type": "Feature",
+   "properties": {
+    "title": "Kirmân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kirmân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 250-251",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.09105,
+     30.30055
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kirmân. Eyalet: Kirmân. Bağlantılı sahâbî sayısı: 6. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=sircan",
+   "type": "Feature",
+   "properties": {
+    "title": "Sîrcân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Sîrcân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 251",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.68424,
+     29.43942
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Sîrcân. Eyalet: Kirmân. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=tabeseyn",
+   "type": "Feature",
+   "properties": {
+    "title": "Tâbeseyn",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Tâbeseyn",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 251-252",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.63918,
+     29.37106
+    ],
+    "certainty": "uncertain"
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Tabes (Cuhâh) ve Girîn köyü. Eyalet: Yezd / Kirmân. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Koordinat, yerin tarifiyle uyuşmuyor; yazarın kararı bekleniyor.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kirmansah",
+   "type": "Feature",
+   "properties": {
+    "title": "Kirmânşâh",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kirmânşâh",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 252",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.13224,
+     34.38733
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kirmânşâh. Eyalet: Kirmânşâh. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0640"
+      },
+      "end": {
+       "in": "0640"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 19/640"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=dinever",
+   "type": "Feature",
+   "properties": {
+    "title": "Dînever",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Dînever",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 252",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.43487,
+     34.58221
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Sehne'ye bağlı Dînever. Eyalet: Kirmânşâh. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0642"
+      },
+      "end": {
+       "in": "0642"
+      }
+     },
+     {
+      "start": {
+       "in": "0643"
+      },
+      "end": {
+       "in": "0643"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 21/642, 22/643"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=hulvan",
+   "type": "Feature",
+   "properties": {
+    "title": "Hulvân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Hulvân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 252-253",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.85579,
+     34.46501
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Serpûl-i Zehâb. Eyalet: Kirmânşâh. Bağlantılı sahâbî sayısı: 3. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0638"
+      },
+      "end": {
+       "in": "0638"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 16/638"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kum",
+   "type": "Feature",
+   "properties": {
+    "title": "Kum",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kum",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 253",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.87532,
+     34.65881
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Kum. Eyalet: Kum. Bağlantılı sahâbî sayısı: 2. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0642"
+      },
+      "end": {
+       "in": "0642"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 21/642"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=kumis",
+   "type": "Feature",
+   "properties": {
+    "title": "Kûmis",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Kûmis",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 253-254",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.33114,
+     36.16674
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Dâmegân. Eyalet: Simnân. Bağlantılı sahâbî sayısı: 6. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0643"
+      },
+      "end": {
+       "in": "0643"
+      }
+     },
+     {
+      "start": {
+       "in": "0651"
+      },
+      "end": {
+       "in": "0651"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 22/643, 30/651"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=mukran",
+   "type": "Feature",
+   "properties": {
+    "title": "Mukrân",
+    "ccodes": [
+     "IR",
+     "PK"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Mukrân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 254-255",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.61647,
+     25.48641
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Çâbahâr, Konârek, Daştiârî, Nîkşehr (İran) ve Pakistan'daki Mekrân. Eyalet: Sîstan ve Belûcistan. Bağlantılı sahâbî sayısı: 5. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0639"
+      },
+      "end": {
+       "in": "0639"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 18/639"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=nisabur",
+   "type": "Feature",
+   "properties": {
+    "title": "Nîşâbur",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Nîşâbur",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 255-256",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.789,
+     36.19836
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Nîşâbur. Eyalet: Razavî Horasan. Bağlantılı sahâbî sayısı: 30. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0652"
+      },
+      "end": {
+       "in": "0652"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 31/652"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=beyhak",
+   "type": "Feature",
+   "properties": {
+    "title": "Beyhak",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Beyhak",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 256",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.67934,
+     36.21344
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Sebzevar. Eyalet: Razavî Horasan. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=rey",
+   "type": "Feature",
+   "properties": {
+    "title": "Rey",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Rey",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 256-257",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4457,
+     35.60078
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Tahran'ın Rey semti. Eyalet: Tahran. Bağlantılı sahâbî sayısı: 8. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0643"
+      },
+      "end": {
+       "in": "0643"
+      }
+     },
+     {
+      "start": {
+       "in": "0644"
+      },
+      "end": {
+       "in": "0644"
+      }
+     },
+     {
+      "start": {
+       "in": "0646"
+      },
+      "end": {
+       "in": "0646"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 22/643, 23/644, 25/646"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=risehr",
+   "type": "Feature",
+   "properties": {
+    "title": "Rîşehr",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Rîşehr",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 257-258",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.82979,
+     28.9012
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Bûşehr kıyısındaki kalıntılar. Eyalet: Bûşehr. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=tevvec",
+   "type": "Feature",
+   "properties": {
+    "title": "Tevvec",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P",
+     "S"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Tevvec",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 258-259",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.18744,
+     29.31202
+    ],
+    "certainty": "less-certain"
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Borazcan'ın kuzeyinde Deh Kaid çevresi (tahmin). Eyalet: Bûşehr. Bağlantılı sahâbî sayısı: 4. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0640"
+      },
+      "end": {
+       "in": "0640"
+      }
+     },
+     {
+      "start": {
+       "in": "0644"
+      },
+      "end": {
+       "in": "0644"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 19/640, 23/644"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=taberistan",
+   "type": "Feature",
+   "properties": {
+    "title": "Taberistân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "L"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Taberistân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 259",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.34841,
+     36.47639
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Mâzenderân eyaleti (merkezi Âmul). Eyalet: Mâzenderân. Bağlantılı sahâbî sayısı: 8. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    },
+    {
+     "value": "Bölge adıdır; koordinat temsilî bir noktadır.",
+     "lang": "tr",
+     "source": "https://alpkiraym.github.io/iran-sahabe-atlasi/"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0649"
+      },
+      "end": {
+       "in": "0649"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 29/649"
+   }
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=zencan",
+   "type": "Feature",
+   "properties": {
+    "title": "Zencân",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Zencân",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 259",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.49789,
+     36.68332
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Zencân. Eyalet: Zencân. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ]
+  },
+  {
+   "@id": "https://alpkiraym.github.io/iran-sahabe-atlasi/#yer=ebher",
+   "type": "Feature",
+   "properties": {
+    "title": "Ebher",
+    "ccodes": [
+     "IR"
+    ],
+    "fclasses": [
+     "P"
+    ]
+   },
+   "names": [
+    {
+     "toponym": "Ebher",
+     "lang": "tr",
+     "citations": [
+      {
+       "label": "Alpkıray, Akademik Siyer Dergisi 14 (2026), s. 259-260",
+       "year": 2026,
+       "@id": "https://doi.org/10.47169/samer.1983044"
+      }
+     ]
+    }
+   ],
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.22898,
+     36.14655
+    ]
+   },
+   "links": [
+    {
+     "type": "subjectOf",
+     "identifier": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "descriptions": [
+    {
+     "value": "Bugünkü karşılığı: Ebher kalesi kalıntıları. Eyalet: Zencân. Bağlantılı sahâbî sayısı: 1. ÖRNEKTİR: veri yazarca henüz gözden geçirilmedi.",
+     "lang": "tr",
+     "source": "https://doi.org/10.47169/samer.1983044"
+    }
+   ],
+   "types": [
+    {
+     "identifier": "aat:300008347",
+     "label": "inhabited places"
+    }
+   ],
+   "when": {
+    "timespans": [
+     {
+      "start": {
+       "in": "0645"
+      },
+      "end": {
+       "in": "0645"
+      }
+     }
+    ],
+    "label": "Makalede tarihli sahâbî bağlantıları (hicrî/mîlâdî): 24/645"
+   }
+  }
+ ]
+}
