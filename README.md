@@ -65,6 +65,20 @@ Makalenin 253 dipnotunun tam metni (`dipnot_no`, `metin`).
 ### `yerler.geojson`
 Yerler ve iki türbe (Şuşter'de Berâ b. Mâlik, Sebzevar'da Ebû Rifâa). Dosya QGIS'e doğrudan yüklenebilir.
 
+### `yerler.lpf.json`
+Yerlerin [Linked Places Format](https://github.com/LinkedPasts/linked-places-format) (GeoJSON-LD) karşılığı. `araclar/lpf_uret.py` CSV dosyalarından üretir. Dış sözlük eşleşmesi içermez. Konumu tartışmalı yerler `certainty` alanıyla işaretlidir.
+
+## Doğrulama
+
+Veriyi değiştirdikten sonra (Python 3, ek paket gerekmez):
+
+```
+python3 araclar/lpf_uret.py
+python3 araclar/dogrula.py
+```
+
+`dogrula.py` kimlikleri, sayıları, dipnotları, yılları, koordinatları ve CSV, GeoJSON, LPF ile sayfaya gömülü verinin uyumunu denetler. Hiçbir dosyayı değiştirmez.
+
 ## Yöntem
 
 1. Sahâbî–yer eşleşmeleri ve hadis sayıları makalenin ek tablosundan (s. 267-271) alındı. Ek tabloda olmayan bir bağlantı eklenmedi.
@@ -87,3 +101,11 @@ Yerler ve iki türbe (Şuşter'de Berâ b. Mâlik, Sebzevar'da Ebû Rifâa). Dos
 Makale **CC BY-NC 4.0** lisanslıdır. Bu veri seti de aynı lisansla yayımlanır: kaynak gösterilerek ve ticari olmayan amaçla kullanılabilir.
 
 Harita altlıkları: Esri, Maxar, Earthstar Geographics, HERE, Garmin, © OpenStreetMap katkıcıları.
+
+## Telefonda uygulama gibi kullanma
+
+Site ana ekrana eklenebilir (`site.webmanifest`, `sw.js`). iPhone'da Paylaş › Ana Ekrana Ekle, Android'de ⋮ › Ana ekrana ekle. Veriler internet yokken de açılır; uydu görüntüsü yalnızca internet varken gelir.
+
+`yer/` ve `sahabi/` sayfaları ile `sitemap.xml`, `python3 araclar/sayfalar_uret.py` ile üretilir. Veri değişince yeniden çalıştırın.
+
+`kutuphane/`: Leaflet 1.9.4 (BSD-2), leaflet-gesture-handling 1.2.2 (MIT), ülke sınırları Natural Earth (kamu malı).
